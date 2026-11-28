@@ -25,7 +25,6 @@ Arctovish
 Arctozolt
 Arrokuda
 Articuno (Galar)
-Audino
 Azelf
 Azurill
 Baltoy
@@ -122,14 +121,11 @@ Girafarig
 Giratina (Altered)
 Giratina (Origin)
 Glameow
-Gligar
 Goldeen
 Goomy
-Gossifleur
 Gothita
 Grimer
 Grimer (Alola)
-Grookey
 Groudon
 Grubbin
 Gulpin
@@ -139,7 +135,6 @@ Hawlucha
 Heatran
 Helioptile
 Hippopotas
-Hoopa
 HootHoot
 Hoppip
 Igglybuff
@@ -178,7 +173,6 @@ Mareanie
 Marshadow
 Meditite
 Meloetta
-Meowth (Alola)
 Meowth (Galar)
 Mesprit
 Mew
@@ -193,7 +187,6 @@ Mudbray
 Munchlax
 Natu
 Necrozma
-Nickit
 NidoranF
 NidoranM
 Nihilego
@@ -213,7 +206,6 @@ Petilil
 Phanpy
 Phantump
 Pheromosa
-Phione
 Pidove
 Pikipek
 Pincurchin
@@ -242,7 +234,6 @@ Rufflet
 Sableye
 Salandit
 Sawk
-Scorbunny
 Scraggy
 Seedot
 Seel
@@ -264,7 +255,6 @@ Skarmory
 Skitty
 Skorupi
 Skrelp
-Skwovet
 Slakoth
 Slugma
 Smeargle
@@ -272,7 +262,6 @@ Smoochum
 Snom
 Snorunt
 Snubbull
-Sobble
 Solosis
 Solrock
 Spearow
@@ -292,10 +281,6 @@ Surskit
 Swablu
 Taillow
 Tangela
-Tapu Bulu
-Tapu Fini
-Tapu Koko
-Tapu Lele
 Tentacool
 Terrakion
 Throh

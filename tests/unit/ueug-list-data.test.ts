@@ -20,8 +20,27 @@ describe("UE/UG source list", () => {
   it("does not classify newly goldenized species as UE/UG", () => {
     const entries = loadUeugEntries();
 
-    expect(entries).not.toContain("Kangaskhan");
-    expect(entries).not.toContain("Stantler");
+    const goldenized = new Set([
+      "Audino",
+      "Gligar",
+      "Gossifleur",
+      "Grookey",
+      "Hoopa",
+      "Kangaskhan",
+      "Meowth (Alola)",
+      "Nickit",
+      "Phione",
+      "Scorbunny",
+      "Skwovet",
+      "Sobble",
+      "Stantler",
+      "Tapu Bulu",
+      "Tapu Fini",
+      "Tapu Koko",
+      "Tapu Lele"
+    ]);
+    expect(entries.filter((name) => goldenized.has(name))).toEqual([]);
+    expect(entries).toContain("Meowth (Galar)");
   });
 
   it("filters UE/UG names that now have gold rarity records", () => {

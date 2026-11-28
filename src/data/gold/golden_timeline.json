@@ -1084,5 +1084,65 @@
     "release_date": "2026-04-05",
     "event": "Flower Power Easter Mission",
     "date_text": "April 5 - April 11, 2026"
+  },
+  {
+    "name": "GoldenSkwovet",
+    "release_date": "",
+    "event": "Galar Gift Shop",
+    "date_text": "First seen April 30, 2026"
+  },
+  {
+    "name": "GoldenGrookey",
+    "release_date": "2026-08-02",
+    "event": "Shrimpy's Birthday (Mystery Gift)",
+    "date_text": "August 2, 2026"
+  },
+  {
+    "name": "GoldenScorbunny",
+    "release_date": "2026-08-02",
+    "event": "Shrimpy's Birthday",
+    "date_text": "August 2, 2026"
+  },
+  {
+    "name": "GoldenSobble",
+    "release_date": "2026-08-02",
+    "event": "Shrimpy's Birthday",
+    "date_text": "August 2, 2026"
+  },
+  {
+    "name": "GoldenNickit",
+    "release_date": "",
+    "event": "",
+    "date_text": "First seen September 7, 2026"
+  },
+  {
+    "name": "GoldenTapu Fini",
+    "release_date": "",
+    "event": "",
+    "date_text": "First seen October 12, 2026"
+  },
+  {
+    "name": "GoldenTapu Bulu",
+    "release_date": "",
+    "event": "",
+    "date_text": "First seen October 13, 2026"
+  },
+  {
+    "name": "GoldenTapu Koko",
+    "release_date": "",
+    "event": "",
+    "date_text": "First seen October 18, 2026"
+  },
+  {
+    "name": "GoldenTapu Lele",
+    "release_date": "",
+    "event": "",
+    "date_text": "First seen October 25, 2026"
+  },
+  {
+    "name": "GoldenGligar",
+    "release_date": "",
+    "event": "",
+    "date_text": "First seen October 31, 2026"
   }
 ]
