@@ -1,25 +1,169 @@
 {
   "source_url": "https://www.tppcrpg.net/rarity.html",
-  "source_last_updated": "12-14-2026 06:30",
-  "extracted_at": "2026-12-14T21:56:22.279Z",
-  "golden_rarity_count": 417,
+  "source_last_updated": "12-21-2026 06:30",
+  "extracted_at": "2026-12-21T12:33:01.593Z",
+  "golden_rarity_count": 421,
   "timeline_count": 191,
   "timeline_missing_count": 2,
   "timeline_missing_names": [
     "GoldenGolett",
     "GoldenDruddigon"
   ],
-  "rarity_only_count": 0,
-  "rarity_only_names": [],
-  "rarity_only_by_key": {},
-  "rarity_only": [],
+  "rarity_only_count": 3,
+  "rarity_only_names": [
+    "GoldenMagearna (Original)",
+    "GoldenMeltan",
+    "GoldenZeraora"
+  ],
+  "rarity_only_by_key": {
+    "goldenmagearnaoriginal": {
+      "name": "GoldenMagearna (Original)",
+      "found": true,
+      "matched_mode": "exact",
+      "matched_name": "GoldenMagearna (Original)",
+      "rank": 1,
+      "male": 0,
+      "female": 0,
+      "genderless": 1,
+      "ungendered": 0,
+      "total": 1,
+      "forms": [
+        {
+          "name": "GoldenMagearna (Original)",
+          "rank": 1,
+          "male": 0,
+          "female": 0,
+          "genderless": 1,
+          "ungendered": 0,
+          "total": 1
+        }
+      ]
+    },
+    "goldenmeltan": {
+      "name": "GoldenMeltan",
+      "found": true,
+      "matched_mode": "exact",
+      "matched_name": "GoldenMeltan",
+      "rank": 1,
+      "male": 0,
+      "female": 0,
+      "genderless": 1,
+      "ungendered": 0,
+      "total": 1,
+      "forms": [
+        {
+          "name": "GoldenMeltan",
+          "rank": 1,
+          "male": 0,
+          "female": 0,
+          "genderless": 1,
+          "ungendered": 0,
+          "total": 1
+        }
+      ]
+    },
+    "goldenzeraora": {
+      "name": "GoldenZeraora",
+      "found": true,
+      "matched_mode": "exact",
+      "matched_name": "GoldenZeraora",
+      "rank": 94,
+      "male": 0,
+      "female": 0,
+      "genderless": 2,
+      "ungendered": 0,
+      "total": 2,
+      "forms": [
+        {
+          "name": "GoldenZeraora",
+          "rank": 94,
+          "male": 0,
+          "female": 0,
+          "genderless": 2,
+          "ungendered": 0,
+          "total": 2
+        }
+      ]
+    }
+  },
+  "rarity_only": [
+    {
+      "name": "GoldenMagearna (Original)",
+      "found": true,
+      "matched_mode": "exact",
+      "matched_name": "GoldenMagearna (Original)",
+      "rank": 1,
+      "male": 0,
+      "female": 0,
+      "genderless": 1,
+      "ungendered": 0,
+      "total": 1,
+      "forms": [
+        {
+          "name": "GoldenMagearna (Original)",
+          "rank": 1,
+          "male": 0,
+          "female": 0,
+          "genderless": 1,
+          "ungendered": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "name": "GoldenMeltan",
+      "found": true,
+      "matched_mode": "exact",
+      "matched_name": "GoldenMeltan",
+      "rank": 1,
+      "male": 0,
+      "female": 0,
+      "genderless": 1,
+      "ungendered": 0,
+      "total": 1,
+      "forms": [
+        {
+          "name": "GoldenMeltan",
+          "rank": 1,
+          "male": 0,
+          "female": 0,
+          "genderless": 1,
+          "ungendered": 0,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "name": "GoldenZeraora",
+      "found": true,
+      "matched_mode": "exact",
+      "matched_name": "GoldenZeraora",
+      "rank": 94,
+      "male": 0,
+      "female": 0,
+      "genderless": 2,
+      "ungendered": 0,
+      "total": 2,
+      "forms": [
+        {
+          "name": "GoldenZeraora",
+          "rank": 94,
+          "male": 0,
+          "female": 0,
+          "genderless": 2,
+          "ungendered": 0,
+          "total": 2
+        }
+      ]
+    }
+  ],
   "timeline_by_key": {
     "goldenlugia": {
       "name": "GoldenLugia",
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLugia",
-      "rank": 88,
+      "rank": 94,
       "male": 0,
       "female": 0,
       "genderless": 0,
@@ -28,7 +172,7 @@
       "forms": [
         {
           "name": "GoldenLugia",
-          "rank": 88,
+          "rank": 94,
           "male": 0,
           "female": 0,
           "genderless": 0,
@@ -42,7 +186,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenOddish",
-      "rank": 220,
+      "rank": 232,
       "male": 2,
       "female": 0,
       "genderless": 0,
@@ -51,7 +195,7 @@
       "forms": [
         {
           "name": "GoldenOddish",
-          "rank": 220,
+          "rank": 232,
           "male": 2,
           "female": 0,
           "genderless": 0,
@@ -65,7 +209,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenWobbuffet",
-      "rank": 88,
+      "rank": 94,
       "male": 0,
       "female": 0,
       "genderless": 0,
@@ -74,7 +218,7 @@
       "forms": [
         {
           "name": "GoldenWobbuffet",
-          "rank": 88,
+          "rank": 94,
           "male": 0,
           "female": 0,
           "genderless": 0,
@@ -88,7 +232,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLapras",
-      "rank": 251,
+      "rank": 264,
       "male": 0,
       "female": 0,
       "genderless": 0,
@@ -97,7 +241,7 @@
       "forms": [
         {
           "name": "GoldenLapras",
-          "rank": 251,
+          "rank": 264,
           "male": 0,
           "female": 0,
           "genderless": 0,
@@ -111,7 +255,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenScyther",
-      "rank": 292,
+      "rank": 307,
       "male": 1,
       "female": 1,
       "genderless": 0,
@@ -120,7 +264,7 @@
       "forms": [
         {
           "name": "GoldenScyther",
-          "rank": 292,
+          "rank": 307,
           "male": 1,
           "female": 1,
           "genderless": 0,
@@ -134,7 +278,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHoundour",
-      "rank": 873,
+      "rank": 887,
       "male": 2,
       "female": 4,
       "genderless": 0,
@@ -143,7 +287,7 @@
       "forms": [
         {
           "name": "GoldenHoundour",
-          "rank": 873,
+          "rank": 887,
           "male": 2,
           "female": 4,
           "genderless": 0,
@@ -157,7 +301,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMeowth",
-      "rank": 1162,
+      "rank": 1181,
       "male": 10,
       "female": 10,
       "genderless": 3,
@@ -166,7 +310,7 @@
       "forms": [
         {
           "name": "GoldenMeowth",
-          "rank": 1162,
+          "rank": 1181,
           "male": 10,
           "female": 10,
           "genderless": 3,
@@ -180,7 +324,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGloom",
-      "rank": 698,
+      "rank": 711,
       "male": 1,
       "female": 0,
       "genderless": 0,
@@ -189,7 +333,7 @@
       "forms": [
         {
           "name": "GoldenGloom",
-          "rank": 698,
+          "rank": 711,
           "male": 1,
           "female": 0,
           "genderless": 0,
@@ -203,7 +347,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDelibird",
-      "rank": 971,
+      "rank": 985,
       "male": 7,
       "female": 4,
       "genderless": 0,
@@ -212,7 +356,7 @@
       "forms": [
         {
           "name": "GoldenDelibird",
-          "rank": 971,
+          "rank": 985,
           "male": 7,
           "female": 4,
           "genderless": 0,
@@ -226,7 +370,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenWooper",
-      "rank": 940,
+      "rank": 954,
       "male": 3,
       "female": 5,
       "genderless": 0,
@@ -235,7 +379,7 @@
       "forms": [
         {
           "name": "GoldenWooper",
-          "rank": 940,
+          "rank": 954,
           "male": 3,
           "female": 5,
           "genderless": 0,
@@ -249,7 +393,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAbsol",
-      "rank": 698,
+      "rank": 711,
       "male": 8,
       "female": 1,
       "genderless": 0,
@@ -258,7 +402,7 @@
       "forms": [
         {
           "name": "GoldenAbsol",
-          "rank": 698,
+          "rank": 711,
           "male": 8,
           "female": 1,
           "genderless": 0,
@@ -272,21 +416,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHeracross",
-      "rank": 840,
+      "rank": 857,
       "male": 10,
       "female": 5,
       "genderless": 0,
-      "ungendered": 50,
-      "total": 65,
+      "ungendered": 51,
+      "total": 66,
       "forms": [
         {
           "name": "GoldenHeracross",
-          "rank": 840,
+          "rank": 857,
           "male": 10,
           "female": 5,
           "genderless": 0,
-          "ungendered": 50,
-          "total": 65
+          "ungendered": 51,
+          "total": 66
         }
       ]
     },
@@ -295,21 +439,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSudowoodo",
-      "rank": 1171,
+      "rank": 1192,
       "male": 10,
       "female": 8,
       "genderless": 0,
-      "ungendered": 259,
-      "total": 277,
+      "ungendered": 263,
+      "total": 281,
       "forms": [
         {
           "name": "GoldenSudowoodo",
-          "rank": 1171,
+          "rank": 1192,
           "male": 10,
           "female": 8,
           "genderless": 0,
-          "ungendered": 259,
-          "total": 277
+          "ungendered": 263,
+          "total": 281
         }
       ]
     },
@@ -318,21 +462,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFarfetchd",
-      "rank": 1101,
+      "rank": 1122,
       "male": 17,
       "female": 11,
       "genderless": 1,
-      "ungendered": 190,
-      "total": 219,
+      "ungendered": 192,
+      "total": 221,
       "forms": [
         {
           "name": "GoldenFarfetchd",
-          "rank": 1101,
+          "rank": 1122,
           "male": 17,
           "female": 11,
           "genderless": 1,
-          "ungendered": 190,
-          "total": 219
+          "ungendered": 192,
+          "total": 221
         }
       ]
     },
@@ -341,7 +485,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSnorlax",
-      "rank": 1068,
+      "rank": 1085,
       "male": 130,
       "female": 34,
       "genderless": 0,
@@ -350,7 +494,7 @@
       "forms": [
         {
           "name": "GoldenSnorlax",
-          "rank": 1068,
+          "rank": 1085,
           "male": 130,
           "female": 34,
           "genderless": 0,
@@ -364,21 +508,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMawile",
-      "rank": 1096,
-      "male": 103,
+      "rank": 1116,
+      "male": 104,
       "female": 88,
       "genderless": 0,
       "ungendered": 23,
-      "total": 214,
+      "total": 215,
       "forms": [
         {
           "name": "GoldenMawile",
-          "rank": 1096,
-          "male": 103,
+          "rank": 1116,
+          "male": 104,
           "female": 88,
           "genderless": 0,
           "ungendered": 23,
-          "total": 214
+          "total": 215
         }
       ]
     },
@@ -387,21 +531,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenShroomish",
-      "rank": 1501,
-      "male": 329,
-      "female": 243,
+      "rank": 1532,
+      "male": 334,
+      "female": 252,
       "genderless": 0,
       "ungendered": 0,
-      "total": 572,
+      "total": 586,
       "forms": [
         {
           "name": "GoldenShroomish",
-          "rank": 1501,
-          "male": 329,
-          "female": 243,
+          "rank": 1532,
+          "male": 334,
+          "female": 252,
           "genderless": 0,
           "ungendered": 0,
-          "total": 572
+          "total": 586
         }
       ]
     },
@@ -410,21 +554,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMareep",
-      "rank": 1559,
+      "rank": 1579,
       "male": 313,
-      "female": 277,
+      "female": 278,
       "genderless": 0,
       "ungendered": 68,
-      "total": 658,
+      "total": 659,
       "forms": [
         {
           "name": "GoldenMareep",
-          "rank": 1559,
+          "rank": 1579,
           "male": 313,
-          "female": 277,
+          "female": 278,
           "genderless": 0,
           "ungendered": 68,
-          "total": 658
+          "total": 659
         }
       ]
     },
@@ -433,21 +577,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMiltank",
-      "rank": 1226,
+      "rank": 1249,
       "male": 0,
-      "female": 316,
+      "female": 317,
       "genderless": 0,
       "ungendered": 6,
-      "total": 322,
+      "total": 323,
       "forms": [
         {
           "name": "GoldenMiltank",
-          "rank": 1226,
+          "rank": 1249,
           "male": 0,
-          "female": 316,
+          "female": 317,
           "genderless": 0,
           "ungendered": 6,
-          "total": 322
+          "total": 323
         }
       ]
     },
@@ -456,7 +600,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenKabuto",
-      "rank": 1220,
+      "rank": 1240,
       "male": 194,
       "female": 66,
       "genderless": 0,
@@ -465,7 +609,7 @@
       "forms": [
         {
           "name": "GoldenKabuto",
-          "rank": 1220,
+          "rank": 1240,
           "male": 194,
           "female": 66,
           "genderless": 0,
@@ -479,21 +623,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGastly",
-      "rank": 1612,
+      "rank": 1631,
       "male": 401,
       "female": 270,
       "genderless": 0,
-      "ungendered": 84,
-      "total": 755,
+      "ungendered": 85,
+      "total": 756,
       "forms": [
         {
           "name": "GoldenGastly",
-          "rank": 1612,
+          "rank": 1631,
           "male": 401,
           "female": 270,
           "genderless": 0,
-          "ungendered": 84,
-          "total": 755
+          "ungendered": 85,
+          "total": 756
         }
       ]
     },
@@ -502,7 +646,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSpheal",
-      "rank": 1633,
+      "rank": 1654,
       "male": 421,
       "female": 313,
       "genderless": 0,
@@ -511,7 +655,7 @@
       "forms": [
         {
           "name": "GoldenSpheal",
-          "rank": 1633,
+          "rank": 1654,
           "male": 421,
           "female": 313,
           "genderless": 0,
@@ -525,21 +669,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSlowpoke",
-      "rank": 1409,
-      "male": 208,
-      "female": 260,
+      "rank": 1430,
+      "male": 209,
+      "female": 261,
       "genderless": 0,
       "ungendered": 0,
-      "total": 468,
+      "total": 470,
       "forms": [
         {
           "name": "GoldenSlowpoke",
-          "rank": 1409,
-          "male": 208,
-          "female": 260,
+          "rank": 1430,
+          "male": 209,
+          "female": 261,
           "genderless": 0,
           "ungendered": 0,
-          "total": 468
+          "total": 470
         }
       ]
     },
@@ -548,21 +692,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenShuckle",
-      "rank": 1049,
+      "rank": 1065,
       "male": 0,
       "female": 0,
       "genderless": 0,
-      "ungendered": 177,
-      "total": 177,
+      "ungendered": 178,
+      "total": 178,
       "forms": [
         {
           "name": "GoldenShuckle",
-          "rank": 1049,
+          "rank": 1065,
           "male": 0,
           "female": 0,
           "genderless": 0,
-          "ungendered": 177,
-          "total": 177
+          "ungendered": 178,
+          "total": 178
         }
       ]
     },
@@ -571,7 +715,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCharmander",
-      "rank": 1346,
+      "rank": 1365,
       "male": 203,
       "female": 36,
       "genderless": 2,
@@ -580,7 +724,7 @@
       "forms": [
         {
           "name": "GoldenCharmander",
-          "rank": 1346,
+          "rank": 1365,
           "male": 203,
           "female": 36,
           "genderless": 2,
@@ -594,21 +738,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenVulpix",
-      "rank": 1598,
+      "rank": 1618,
       "male": 266,
       "female": 340,
       "genderless": 0,
-      "ungendered": 127,
-      "total": 733,
+      "ungendered": 128,
+      "total": 734,
       "forms": [
         {
           "name": "GoldenVulpix",
-          "rank": 1598,
+          "rank": 1618,
           "male": 266,
           "female": 340,
           "genderless": 0,
-          "ungendered": 127,
-          "total": 733
+          "ungendered": 128,
+          "total": 734
         }
       ]
     },
@@ -617,7 +761,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPoochyena",
-      "rank": 1511,
+      "rank": 1530,
       "male": 394,
       "female": 187,
       "genderless": 0,
@@ -626,7 +770,7 @@
       "forms": [
         {
           "name": "GoldenPoochyena",
-          "rank": 1511,
+          "rank": 1530,
           "male": 394,
           "female": 187,
           "genderless": 0,
@@ -640,21 +784,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBeldum",
-      "rank": 1232,
+      "rank": 1257,
       "male": 0,
       "female": 0,
-      "genderless": 306,
+      "genderless": 310,
       "ungendered": 18,
-      "total": 324,
+      "total": 328,
       "forms": [
         {
           "name": "GoldenBeldum",
-          "rank": 1232,
+          "rank": 1257,
           "male": 0,
           "female": 0,
-          "genderless": 306,
+          "genderless": 310,
           "ungendered": 18,
-          "total": 324
+          "total": 328
         }
       ]
     },
@@ -663,21 +807,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRiolu",
-      "rank": 1303,
-      "male": 286,
+      "rank": 1323,
+      "male": 287,
       "female": 85,
       "genderless": 0,
       "ungendered": 0,
-      "total": 371,
+      "total": 372,
       "forms": [
         {
           "name": "GoldenRiolu",
-          "rank": 1303,
-          "male": 286,
+          "rank": 1323,
+          "male": 287,
           "female": 85,
           "genderless": 0,
           "ungendered": 0,
-          "total": 371
+          "total": 372
         }
       ]
     },
@@ -686,21 +830,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAron",
-      "rank": 1617,
-      "male": 388,
+      "rank": 1637,
+      "male": 390,
       "female": 340,
       "genderless": 0,
       "ungendered": 33,
-      "total": 761,
+      "total": 763,
       "forms": [
         {
           "name": "GoldenAron",
-          "rank": 1617,
-          "male": 388,
+          "rank": 1637,
+          "male": 390,
           "female": 340,
           "genderless": 0,
           "ungendered": 33,
-          "total": 761
+          "total": 763
         }
       ]
     },
@@ -709,7 +853,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGeodude",
-      "rank": 1503,
+      "rank": 1521,
       "male": 306,
       "female": 243,
       "genderless": 0,
@@ -718,7 +862,7 @@
       "forms": [
         {
           "name": "GoldenGeodude",
-          "rank": 1503,
+          "rank": 1521,
           "male": 306,
           "female": 243,
           "genderless": 0,
@@ -732,21 +876,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSunkern",
-      "rank": 1420,
+      "rank": 1441,
       "male": 211,
-      "female": 216,
+      "female": 217,
       "genderless": 0,
       "ungendered": 52,
-      "total": 479,
+      "total": 480,
       "forms": [
         {
           "name": "GoldenSunkern",
-          "rank": 1420,
+          "rank": 1441,
           "male": 211,
-          "female": 216,
+          "female": 217,
           "genderless": 0,
           "ungendered": 52,
-          "total": 479
+          "total": 480
         }
       ]
     },
@@ -755,7 +899,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLotad",
-      "rank": 1736,
+      "rank": 1755,
       "male": 504,
       "female": 514,
       "genderless": 0,
@@ -764,7 +908,7 @@
       "forms": [
         {
           "name": "GoldenLotad",
-          "rank": 1736,
+          "rank": 1755,
           "male": 504,
           "female": 514,
           "genderless": 0,
@@ -778,21 +922,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDratini",
-      "rank": 1906,
-      "male": 926,
+      "rank": 1925,
+      "male": 929,
       "female": 654,
       "genderless": 0,
       "ungendered": 150,
-      "total": 1730,
+      "total": 1733,
       "forms": [
         {
           "name": "GoldenDratini",
-          "rank": 1906,
-          "male": 926,
+          "rank": 1925,
+          "male": 929,
           "female": 654,
           "genderless": 0,
           "ungendered": 150,
-          "total": 1730
+          "total": 1733
         }
       ]
     },
@@ -801,7 +945,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMudkip",
-      "rank": 596,
+      "rank": 609,
       "male": 16,
       "female": 3,
       "genderless": 0,
@@ -810,7 +954,7 @@
       "forms": [
         {
           "name": "GoldenMudkip",
-          "rank": 596,
+          "rank": 609,
           "male": 16,
           "female": 3,
           "genderless": 0,
@@ -824,21 +968,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRalts",
-      "rank": 1472,
+      "rank": 1493,
       "male": 262,
-      "female": 223,
+      "female": 224,
       "genderless": 0,
       "ungendered": 54,
-      "total": 539,
+      "total": 540,
       "forms": [
         {
           "name": "GoldenRalts",
-          "rank": 1472,
+          "rank": 1493,
           "male": 262,
-          "female": 223,
+          "female": 224,
           "genderless": 0,
           "ungendered": 54,
-          "total": 539
+          "total": 540
         }
       ]
     },
@@ -847,7 +991,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPoliwag",
-      "rank": 1432,
+      "rank": 1452,
       "male": 300,
       "female": 128,
       "genderless": 0,
@@ -856,7 +1000,7 @@
       "forms": [
         {
           "name": "GoldenPoliwag",
-          "rank": 1432,
+          "rank": 1452,
           "male": 300,
           "female": 128,
           "genderless": 0,
@@ -870,7 +1014,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDuskull",
-      "rank": 622,
+      "rank": 639,
       "male": 9,
       "female": 12,
       "genderless": 0,
@@ -879,7 +1023,7 @@
       "forms": [
         {
           "name": "GoldenDuskull",
-          "rank": 622,
+          "rank": 639,
           "male": 9,
           "female": 12,
           "genderless": 0,
@@ -893,21 +1037,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPsyduck",
-      "rank": 1867,
-      "male": 673,
-      "female": 775,
+      "rank": 1886,
+      "male": 676,
+      "female": 776,
       "genderless": 0,
       "ungendered": 70,
-      "total": 1518,
+      "total": 1522,
       "forms": [
         {
           "name": "GoldenPsyduck",
-          "rank": 1867,
-          "male": 673,
-          "female": 775,
+          "rank": 1886,
+          "male": 676,
+          "female": 776,
           "genderless": 0,
           "ungendered": 70,
-          "total": 1518
+          "total": 1522
         }
       ]
     },
@@ -916,21 +1060,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSnover",
-      "rank": 1675,
+      "rank": 1696,
       "male": 548,
-      "female": 344,
+      "female": 345,
       "genderless": 0,
       "ungendered": 0,
-      "total": 892,
+      "total": 893,
       "forms": [
         {
           "name": "GoldenSnover",
-          "rank": 1675,
+          "rank": 1696,
           "male": 548,
-          "female": 344,
+          "female": 345,
           "genderless": 0,
           "ungendered": 0,
-          "total": 892
+          "total": 893
         }
       ]
     },
@@ -939,7 +1083,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLarvitar",
-      "rank": 752,
+      "rank": 767,
       "male": 26,
       "female": 14,
       "genderless": 0,
@@ -948,7 +1092,7 @@
       "forms": [
         {
           "name": "GoldenLarvitar",
-          "rank": 752,
+          "rank": 767,
           "male": 26,
           "female": 14,
           "genderless": 0,
@@ -962,21 +1106,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCranidos",
-      "rank": 1737,
-      "male": 813,
+      "rank": 1756,
+      "male": 814,
       "female": 282,
       "genderless": 0,
       "ungendered": 0,
-      "total": 1095,
+      "total": 1096,
       "forms": [
         {
           "name": "GoldenCranidos",
-          "rank": 1737,
-          "male": 813,
+          "rank": 1756,
+          "male": 814,
           "female": 282,
           "genderless": 0,
           "ungendered": 0,
-          "total": 1095
+          "total": 1096
         }
       ]
     },
@@ -985,7 +1129,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAbra",
-      "rank": 1332,
+      "rank": 1352,
       "male": 285,
       "female": 90,
       "genderless": 0,
@@ -994,7 +1138,7 @@
       "forms": [
         {
           "name": "GoldenAbra",
-          "rank": 1332,
+          "rank": 1352,
           "male": 285,
           "female": 90,
           "genderless": 0,
@@ -1008,7 +1152,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRotom",
-      "rank": 1514,
+      "rank": 1534,
       "male": 0,
       "female": 0,
       "genderless": 588,
@@ -1017,7 +1161,7 @@
       "forms": [
         {
           "name": "GoldenRotom",
-          "rank": 1514,
+          "rank": 1534,
           "male": 0,
           "female": 0,
           "genderless": 588,
@@ -1031,7 +1175,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBagon",
-      "rank": 1499,
+      "rank": 1519,
       "male": 302,
       "female": 240,
       "genderless": 0,
@@ -1040,7 +1184,7 @@
       "forms": [
         {
           "name": "GoldenBagon",
-          "rank": 1499,
+          "rank": 1519,
           "male": 302,
           "female": 240,
           "genderless": 0,
@@ -1054,21 +1198,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCacnea",
-      "rank": 1962,
-      "male": 1051,
-      "female": 857,
+      "rank": 1982,
+      "male": 1055,
+      "female": 859,
       "genderless": 0,
-      "ungendered": 73,
-      "total": 1981,
+      "ungendered": 74,
+      "total": 1988,
       "forms": [
         {
           "name": "GoldenCacnea",
-          "rank": 1962,
-          "male": 1051,
-          "female": 857,
+          "rank": 1982,
+          "male": 1055,
+          "female": 859,
           "genderless": 0,
-          "ungendered": 73,
-          "total": 1981
+          "ungendered": 74,
+          "total": 1988
         }
       ]
     },
@@ -1100,7 +1244,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMagnemite",
-      "rank": 1643,
+      "rank": 1663,
       "male": 0,
       "female": 0,
       "genderless": 771,
@@ -1109,7 +1253,7 @@
       "forms": [
         {
           "name": "GoldenMagnemite",
-          "rank": 1643,
+          "rank": 1663,
           "male": 0,
           "female": 0,
           "genderless": 771,
@@ -1123,7 +1267,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTimburr",
-      "rank": 898,
+      "rank": 912,
       "male": 42,
       "female": 51,
       "genderless": 0,
@@ -1132,7 +1276,7 @@
       "forms": [
         {
           "name": "GoldenTimburr",
-          "rank": 898,
+          "rank": 912,
           "male": 42,
           "female": 51,
           "genderless": 0,
@@ -1146,7 +1290,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSnivy",
-      "rank": 251,
+      "rank": 264,
       "male": 3,
       "female": 2,
       "genderless": 0,
@@ -1155,7 +1299,7 @@
       "forms": [
         {
           "name": "GoldenSnivy",
-          "rank": 251,
+          "rank": 264,
           "male": 3,
           "female": 2,
           "genderless": 0,
@@ -1169,7 +1313,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTepig",
-      "rank": 341,
+      "rank": 355,
       "male": 5,
       "female": 2,
       "genderless": 0,
@@ -1178,7 +1322,7 @@
       "forms": [
         {
           "name": "GoldenTepig",
-          "rank": 341,
+          "rank": 355,
           "male": 5,
           "female": 2,
           "genderless": 0,
@@ -1192,7 +1336,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenOshawott",
-      "rank": 220,
+      "rank": 232,
       "male": 1,
       "female": 3,
       "genderless": 0,
@@ -1201,7 +1345,7 @@
       "forms": [
         {
           "name": "GoldenOshawott",
-          "rank": 220,
+          "rank": 232,
           "male": 1,
           "female": 3,
           "genderless": 0,
@@ -1215,7 +1359,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTyrogue",
-      "rank": 1694,
+      "rank": 1716,
       "male": 904,
       "female": 0,
       "genderless": 1,
@@ -1224,7 +1368,7 @@
       "forms": [
         {
           "name": "GoldenTyrogue",
-          "rank": 1694,
+          "rank": 1716,
           "male": 904,
           "female": 0,
           "genderless": 1,
@@ -1238,7 +1382,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRoggenrola",
-      "rank": 1635,
+      "rank": 1656,
       "male": 411,
       "female": 392,
       "genderless": 0,
@@ -1247,7 +1391,7 @@
       "forms": [
         {
           "name": "GoldenRoggenrola",
-          "rank": 1635,
+          "rank": 1656,
           "male": 411,
           "female": 392,
           "genderless": 0,
@@ -1297,7 +1441,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGenesect",
-      "rank": 996,
+      "rank": 1010,
       "male": 0,
       "female": 0,
       "genderless": 143,
@@ -1306,7 +1450,7 @@
       "forms": [
         {
           "name": "GoldenGenesect",
-          "rank": 996,
+          "rank": 1010,
           "male": 0,
           "female": 0,
           "genderless": 143,
@@ -1320,7 +1464,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMagikarp",
-      "rank": 1456,
+      "rank": 1476,
       "male": 262,
       "female": 221,
       "genderless": 1,
@@ -1329,7 +1473,7 @@
       "forms": [
         {
           "name": "GoldenMagikarp",
-          "rank": 1456,
+          "rank": 1476,
           "male": 262,
           "female": 221,
           "genderless": 1,
@@ -1343,7 +1487,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGible",
-      "rank": 1325,
+      "rank": 1345,
       "male": 208,
       "female": 180,
       "genderless": 0,
@@ -1352,7 +1496,7 @@
       "forms": [
         {
           "name": "GoldenGible",
-          "rank": 1325,
+          "rank": 1345,
           "male": 208,
           "female": 180,
           "genderless": 0,
@@ -1379,7 +1523,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenKrabby",
-      "rank": 1689,
+      "rank": 1709,
       "male": 448,
       "female": 435,
       "genderless": 0,
@@ -1388,7 +1532,7 @@
       "forms": [
         {
           "name": "GoldenKrabby",
-          "rank": 1689,
+          "rank": 1709,
           "male": 448,
           "female": 435,
           "genderless": 0,
@@ -1402,21 +1546,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenYanma",
-      "rank": 1685,
-      "male": 470,
+      "rank": 1705,
+      "male": 472,
       "female": 383,
       "genderless": 1,
       "ungendered": 73,
-      "total": 927,
+      "total": 929,
       "forms": [
         {
           "name": "GoldenYanma",
-          "rank": 1685,
-          "male": 470,
+          "rank": 1705,
+          "male": 472,
           "female": 383,
           "genderless": 1,
           "ungendered": 73,
-          "total": 927
+          "total": 929
         }
       ]
     },
@@ -1425,7 +1569,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHeatmor",
-      "rank": 251,
+      "rank": 264,
       "male": 2,
       "female": 3,
       "genderless": 0,
@@ -1434,7 +1578,7 @@
       "forms": [
         {
           "name": "GoldenHeatmor",
-          "rank": 251,
+          "rank": 264,
           "male": 2,
           "female": 3,
           "genderless": 0,
@@ -1448,7 +1592,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLarvesta",
-      "rank": 478,
+      "rank": 492,
       "male": 7,
       "female": 5,
       "genderless": 0,
@@ -1457,7 +1601,7 @@
       "forms": [
         {
           "name": "GoldenLarvesta",
-          "rank": 478,
+          "rank": 492,
           "male": 7,
           "female": 5,
           "genderless": 0,
@@ -1471,7 +1615,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMantyke",
-      "rank": 579,
+      "rank": 593,
       "male": 9,
       "female": 8,
       "genderless": 0,
@@ -1480,7 +1624,7 @@
       "forms": [
         {
           "name": "GoldenMantyke",
-          "rank": 579,
+          "rank": 593,
           "male": 9,
           "female": 8,
           "genderless": 0,
@@ -1494,7 +1638,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMantine",
-      "rank": 1110,
+      "rank": 1129,
       "male": 109,
       "female": 86,
       "genderless": 1,
@@ -1503,7 +1647,7 @@
       "forms": [
         {
           "name": "GoldenMantine",
-          "rank": 1110,
+          "rank": 1129,
           "male": 109,
           "female": 86,
           "genderless": 1,
@@ -1517,21 +1661,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBulbasaur",
-      "rank": 1477,
-      "male": 361,
+      "rank": 1497,
+      "male": 362,
       "female": 112,
       "genderless": 2,
       "ungendered": 70,
-      "total": 545,
+      "total": 546,
       "forms": [
         {
           "name": "GoldenBulbasaur",
-          "rank": 1477,
-          "male": 361,
+          "rank": 1497,
+          "male": 362,
           "female": 112,
           "genderless": 2,
           "ungendered": 70,
-          "total": 545
+          "total": 546
         }
       ]
     },
@@ -1563,21 +1707,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCubone",
-      "rank": 1603,
-      "male": 361,
-      "female": 327,
+      "rank": 1623,
+      "male": 362,
+      "female": 328,
       "genderless": 0,
       "ungendered": 53,
-      "total": 741,
+      "total": 743,
       "forms": [
         {
           "name": "GoldenCubone",
-          "rank": 1603,
-          "male": 361,
-          "female": 327,
+          "rank": 1623,
+          "male": 362,
+          "female": 328,
           "genderless": 0,
           "ungendered": 53,
-          "total": 741
+          "total": 743
         }
       ]
     },
@@ -1586,7 +1730,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLitwick",
-      "rank": 1281,
+      "rank": 1299,
       "male": 169,
       "female": 185,
       "genderless": 0,
@@ -1595,7 +1739,7 @@
       "forms": [
         {
           "name": "GoldenLitwick",
-          "rank": 1281,
+          "rank": 1299,
           "male": 169,
           "female": 185,
           "genderless": 0,
@@ -1609,7 +1753,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMewtwo",
-      "rank": 1313,
+      "rank": 1333,
       "male": 0,
       "female": 0,
       "genderless": 347,
@@ -1618,7 +1762,7 @@
       "forms": [
         {
           "name": "GoldenMewtwo",
-          "rank": 1313,
+          "rank": 1333,
           "male": 0,
           "female": 0,
           "genderless": 347,
@@ -1678,7 +1822,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPanpour",
-      "rank": 88,
+      "rank": 94,
       "male": 1,
       "female": 1,
       "genderless": 0,
@@ -1687,7 +1831,7 @@
       "forms": [
         {
           "name": "GoldenPanpour",
-          "rank": 88,
+          "rank": 94,
           "male": 1,
           "female": 1,
           "genderless": 0,
@@ -1724,7 +1868,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSquirtle",
-      "rank": 1220,
+      "rank": 1240,
       "male": 177,
       "female": 85,
       "genderless": 0,
@@ -1733,7 +1877,7 @@
       "forms": [
         {
           "name": "GoldenSquirtle",
-          "rank": 1220,
+          "rank": 1240,
           "male": 177,
           "female": 85,
           "genderless": 0,
@@ -1747,7 +1891,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSandile",
-      "rank": 1039,
+      "rank": 1054,
       "male": 85,
       "female": 83,
       "genderless": 0,
@@ -1756,7 +1900,7 @@
       "forms": [
         {
           "name": "GoldenSandile",
-          "rank": 1039,
+          "rank": 1054,
           "male": 85,
           "female": 83,
           "genderless": 0,
@@ -1770,7 +1914,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAxew",
-      "rank": 1117,
+      "rank": 1136,
       "male": 130,
       "female": 110,
       "genderless": 0,
@@ -1779,7 +1923,7 @@
       "forms": [
         {
           "name": "GoldenAxew",
-          "rank": 1117,
+          "rank": 1136,
           "male": 130,
           "female": 110,
           "genderless": 0,
@@ -1793,7 +1937,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenWailmer",
-      "rank": 1251,
+      "rank": 1271,
       "male": 155,
       "female": 150,
       "genderless": 0,
@@ -1802,7 +1946,7 @@
       "forms": [
         {
           "name": "GoldenWailmer",
-          "rank": 1251,
+          "rank": 1271,
           "male": 155,
           "female": 150,
           "genderless": 0,
@@ -1816,7 +1960,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenJirachi",
-      "rank": 1085,
+      "rank": 1103,
       "male": 0,
       "female": 0,
       "genderless": 202,
@@ -1825,7 +1969,7 @@
       "forms": [
         {
           "name": "GoldenJirachi",
-          "rank": 1085,
+          "rank": 1103,
           "male": 0,
           "female": 0,
           "genderless": 202,
@@ -1839,7 +1983,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenElectrike",
-      "rank": 948,
+      "rank": 962,
       "male": 61,
       "female": 54,
       "genderless": 0,
@@ -1848,7 +1992,7 @@
       "forms": [
         {
           "name": "GoldenElectrike",
-          "rank": 948,
+          "rank": 962,
           "male": 61,
           "female": 54,
           "genderless": 0,
@@ -1862,7 +2006,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSwinub",
-      "rank": 1274,
+      "rank": 1294,
       "male": 156,
       "female": 153,
       "genderless": 0,
@@ -1871,7 +2015,7 @@
       "forms": [
         {
           "name": "GoldenSwinub",
-          "rank": 1274,
+          "rank": 1294,
           "male": 156,
           "female": 153,
           "genderless": 0,
@@ -1885,7 +2029,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenShinx",
-      "rank": 1481,
+      "rank": 1502,
       "male": 287,
       "female": 262,
       "genderless": 0,
@@ -1894,7 +2038,7 @@
       "forms": [
         {
           "name": "GoldenShinx",
-          "rank": 1481,
+          "rank": 1502,
           "male": 287,
           "female": 262,
           "genderless": 0,
@@ -1908,7 +2052,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTauros",
-      "rank": 1541,
+      "rank": 1561,
       "male": 521,
       "female": 85,
       "genderless": 0,
@@ -1917,7 +2061,7 @@
       "forms": [
         {
           "name": "GoldenTauros",
-          "rank": 1541,
+          "rank": 1561,
           "male": 521,
           "female": 85,
           "genderless": 0,
@@ -1931,7 +2075,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenEevee",
-      "rank": 1041,
+      "rank": 1057,
       "male": 73,
       "female": 38,
       "genderless": 1,
@@ -1940,7 +2084,7 @@
       "forms": [
         {
           "name": "GoldenEevee",
-          "rank": 1041,
+          "rank": 1057,
           "male": 73,
           "female": 38,
           "genderless": 1,
@@ -1954,7 +2098,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGrowlithe",
-      "rank": 1167,
+      "rank": 1185,
       "male": 154,
       "female": 85,
       "genderless": 0,
@@ -1963,7 +2107,7 @@
       "forms": [
         {
           "name": "GoldenGrowlithe",
-          "rank": 1167,
+          "rank": 1185,
           "male": 154,
           "female": 85,
           "genderless": 0,
@@ -1977,7 +2121,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLitleo",
-      "rank": 563,
+      "rank": 576,
       "male": 8,
       "female": 3,
       "genderless": 0,
@@ -1986,7 +2130,7 @@
       "forms": [
         {
           "name": "GoldenLitleo",
-          "rank": 563,
+          "rank": 576,
           "male": 8,
           "female": 3,
           "genderless": 0,
@@ -2000,7 +2144,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenChespin",
-      "rank": 1105,
+      "rank": 1124,
       "male": 191,
       "female": 33,
       "genderless": 0,
@@ -2009,7 +2153,7 @@
       "forms": [
         {
           "name": "GoldenChespin",
-          "rank": 1105,
+          "rank": 1124,
           "male": 191,
           "female": 33,
           "genderless": 0,
@@ -2023,7 +2167,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFennekin",
-      "rank": 1211,
+      "rank": 1231,
       "male": 267,
       "female": 44,
       "genderless": 0,
@@ -2032,7 +2176,7 @@
       "forms": [
         {
           "name": "GoldenFennekin",
-          "rank": 1211,
+          "rank": 1231,
           "male": 267,
           "female": 44,
           "genderless": 0,
@@ -2046,7 +2190,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFroakie",
-      "rank": 1048,
+      "rank": 1063,
       "male": 141,
       "female": 35,
       "genderless": 0,
@@ -2055,7 +2199,7 @@
       "forms": [
         {
           "name": "GoldenFroakie",
-          "rank": 1048,
+          "rank": 1063,
           "male": 141,
           "female": 35,
           "genderless": 0,
@@ -2069,7 +2213,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPancham",
-      "rank": 1358,
+      "rank": 1376,
       "male": 215,
       "female": 200,
       "genderless": 0,
@@ -2078,7 +2222,7 @@
       "forms": [
         {
           "name": "GoldenPancham",
-          "rank": 1358,
+          "rank": 1376,
           "male": 215,
           "female": 200,
           "genderless": 0,
@@ -2092,7 +2236,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFletchling",
-      "rank": 1043,
+      "rank": 1059,
       "male": 85,
       "female": 87,
       "genderless": 0,
@@ -2101,7 +2245,7 @@
       "forms": [
         {
           "name": "GoldenFletchling",
-          "rank": 1043,
+          "rank": 1059,
           "male": 85,
           "female": 87,
           "genderless": 0,
@@ -2115,7 +2259,7 @@
       "found": true,
       "matched_mode": "forms_aggregate",
       "matched_name": "GoldenZygarde (50%)",
-      "rank": 88,
+      "rank": 94,
       "male": 0,
       "female": 0,
       "genderless": 16,
@@ -2124,7 +2268,7 @@
       "forms": [
         {
           "name": "GoldenZygarde (50%)",
-          "rank": 88,
+          "rank": 94,
           "male": 0,
           "female": 0,
           "genderless": 2,
@@ -2133,7 +2277,7 @@
         },
         {
           "name": "GoldenZygarde (10%)",
-          "rank": 341,
+          "rank": 355,
           "male": 0,
           "female": 0,
           "genderless": 7,
@@ -2142,7 +2286,7 @@
         },
         {
           "name": "GoldenZygarde (Complete)",
-          "rank": 341,
+          "rank": 355,
           "male": 0,
           "female": 0,
           "genderless": 7,
@@ -2156,7 +2300,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenXerneas",
-      "rank": 789,
+      "rank": 802,
       "male": 0,
       "female": 0,
       "genderless": 48,
@@ -2165,7 +2309,7 @@
       "forms": [
         {
           "name": "GoldenXerneas",
-          "rank": 789,
+          "rank": 802,
           "male": 0,
           "female": 0,
           "genderless": 48,
@@ -2179,7 +2323,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenYveltal",
-      "rank": 827,
+      "rank": 841,
       "male": 0,
       "female": 0,
       "genderless": 58,
@@ -2188,7 +2332,7 @@
       "forms": [
         {
           "name": "GoldenYveltal",
-          "rank": 827,
+          "rank": 841,
           "male": 0,
           "female": 0,
           "genderless": 58,
@@ -2202,7 +2346,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBunnelby",
-      "rank": 165,
+      "rank": 172,
       "male": 2,
       "female": 1,
       "genderless": 0,
@@ -2211,7 +2355,7 @@
       "forms": [
         {
           "name": "GoldenBunnelby",
-          "rank": 165,
+          "rank": 172,
           "male": 2,
           "female": 1,
           "genderless": 0,
@@ -2225,18 +2369,18 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenScatterbug",
-      "rank": 1180,
-      "male": 149,
-      "female": 139,
+      "rank": 1198,
+      "male": 148,
+      "female": 140,
       "genderless": 0,
       "ungendered": 0,
       "total": 288,
       "forms": [
         {
           "name": "GoldenScatterbug",
-          "rank": 1180,
-          "male": 149,
-          "female": 139,
+          "rank": 1198,
+          "male": 148,
+          "female": 140,
           "genderless": 0,
           "ungendered": 0,
           "total": 288
@@ -2248,7 +2392,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBlitzle",
-      "rank": 971,
+      "rank": 985,
       "male": 60,
       "female": 70,
       "genderless": 0,
@@ -2257,7 +2401,7 @@
       "forms": [
         {
           "name": "GoldenBlitzle",
-          "rank": 971,
+          "rank": 985,
           "male": 60,
           "female": 70,
           "genderless": 0,
@@ -2271,7 +2415,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFeebas",
-      "rank": 849,
+      "rank": 863,
       "male": 30,
       "female": 30,
       "genderless": 0,
@@ -2280,7 +2424,7 @@
       "forms": [
         {
           "name": "GoldenFeebas",
-          "rank": 849,
+          "rank": 863,
           "male": 30,
           "female": 30,
           "genderless": 0,
@@ -2294,7 +2438,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTyrunt",
-      "rank": 1237,
+      "rank": 1257,
       "male": 208,
       "female": 120,
       "genderless": 0,
@@ -2303,7 +2447,7 @@
       "forms": [
         {
           "name": "GoldenTyrunt",
-          "rank": 1237,
+          "rank": 1257,
           "male": 208,
           "female": 120,
           "genderless": 0,
@@ -2317,7 +2461,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPichu",
-      "rank": 1404,
+      "rank": 1423,
       "male": 195,
       "female": 185,
       "genderless": 1,
@@ -2326,7 +2470,7 @@
       "forms": [
         {
           "name": "GoldenPichu",
-          "rank": 1404,
+          "rank": 1423,
           "male": 195,
           "female": 185,
           "genderless": 1,
@@ -2340,7 +2484,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenOmanyte",
-      "rank": 1494,
+      "rank": 1515,
       "male": 480,
       "female": 83,
       "genderless": 0,
@@ -2349,7 +2493,7 @@
       "forms": [
         {
           "name": "GoldenOmanyte",
-          "rank": 1494,
+          "rank": 1515,
           "male": 480,
           "female": 83,
           "genderless": 0,
@@ -2363,7 +2507,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenZorua",
-      "rank": 1058,
+      "rank": 1075,
       "male": 108,
       "female": 78,
       "genderless": 0,
@@ -2372,7 +2516,7 @@
       "forms": [
         {
           "name": "GoldenZorua",
-          "rank": 1058,
+          "rank": 1075,
           "male": 108,
           "female": 78,
           "genderless": 0,
@@ -2386,7 +2530,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenChansey",
-      "rank": 1036,
+      "rank": 1051,
       "male": 0,
       "female": 165,
       "genderless": 1,
@@ -2395,7 +2539,7 @@
       "forms": [
         {
           "name": "GoldenChansey",
-          "rank": 1036,
+          "rank": 1051,
           "male": 0,
           "female": 165,
           "genderless": 1,
@@ -2409,7 +2553,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHappiny",
-      "rank": 529,
+      "rank": 544,
       "male": 0,
       "female": 15,
       "genderless": 0,
@@ -2418,7 +2562,7 @@
       "forms": [
         {
           "name": "GoldenHappiny",
-          "rank": 529,
+          "rank": 544,
           "male": 0,
           "female": 15,
           "genderless": 0,
@@ -2432,21 +2576,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMimikyu",
-      "rank": 292,
+      "rank": 232,
       "male": 2,
-      "female": 4,
+      "female": 2,
       "genderless": 0,
       "ungendered": 0,
-      "total": 6,
+      "total": 4,
       "forms": [
         {
           "name": "GoldenMimikyu",
-          "rank": 292,
+          "rank": 232,
           "male": 2,
-          "female": 4,
+          "female": 2,
           "genderless": 0,
           "ungendered": 0,
-          "total": 6
+          "total": 4
         }
       ]
     },
@@ -2455,7 +2599,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenVolcanion",
-      "rank": 992,
+      "rank": 1006,
       "male": 0,
       "female": 0,
       "genderless": 142,
@@ -2464,7 +2608,7 @@
       "forms": [
         {
           "name": "GoldenVolcanion",
-          "rank": 992,
+          "rank": 1006,
           "male": 0,
           "female": 0,
           "genderless": 142,
@@ -2478,7 +2622,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTorchic",
-      "rank": 1295,
+      "rank": 1315,
       "male": 216,
       "female": 134,
       "genderless": 0,
@@ -2487,7 +2631,7 @@
       "forms": [
         {
           "name": "GoldenTorchic",
-          "rank": 1295,
+          "rank": 1315,
           "male": 216,
           "female": 134,
           "genderless": 0,
@@ -2501,21 +2645,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMachop",
-      "rank": 1223,
+      "rank": 1240,
       "male": 162,
-      "female": 117,
+      "female": 116,
       "genderless": 0,
       "ungendered": 41,
-      "total": 320,
+      "total": 319,
       "forms": [
         {
           "name": "GoldenMachop",
-          "rank": 1223,
+          "rank": 1240,
           "male": 162,
-          "female": 117,
+          "female": 116,
           "genderless": 0,
           "ungendered": 41,
-          "total": 320
+          "total": 319
         }
       ]
     },
@@ -2524,7 +2668,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenEkans",
-      "rank": 961,
+      "rank": 974,
       "male": 53,
       "female": 43,
       "genderless": 0,
@@ -2533,7 +2677,7 @@
       "forms": [
         {
           "name": "GoldenEkans",
-          "rank": 961,
+          "rank": 974,
           "male": 53,
           "female": 43,
           "genderless": 0,
@@ -2547,21 +2691,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHo-Oh",
-      "rank": 383,
+      "rank": 355,
       "male": 0,
       "female": 0,
-      "genderless": 8,
+      "genderless": 7,
       "ungendered": 0,
-      "total": 8,
+      "total": 7,
       "forms": [
         {
           "name": "GoldenHo-Oh",
-          "rank": 383,
+          "rank": 355,
           "male": 0,
           "female": 0,
-          "genderless": 8,
+          "genderless": 7,
           "ungendered": 0,
-          "total": 8
+          "total": 7
         }
       ]
     },
@@ -2570,21 +2714,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTreecko",
-      "rank": 1068,
-      "male": 127,
+      "rank": 1088,
+      "male": 128,
       "female": 54,
       "genderless": 0,
       "ungendered": 14,
-      "total": 195,
+      "total": 196,
       "forms": [
         {
           "name": "GoldenTreecko",
-          "rank": 1068,
-          "male": 127,
+          "rank": 1088,
+          "male": 128,
           "female": 54,
           "genderless": 0,
           "ungendered": 14,
-          "total": 195
+          "total": 196
         }
       ]
     },
@@ -2593,7 +2737,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTrapinch",
-      "rank": 977,
+      "rank": 991,
       "male": 54,
       "female": 53,
       "genderless": 0,
@@ -2602,7 +2746,7 @@
       "forms": [
         {
           "name": "GoldenTrapinch",
-          "rank": 977,
+          "rank": 991,
           "male": 54,
           "female": 53,
           "genderless": 0,
@@ -2616,7 +2760,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPidgey",
-      "rank": 341,
+      "rank": 355,
       "male": 4,
       "female": 3,
       "genderless": 0,
@@ -2625,7 +2769,7 @@
       "forms": [
         {
           "name": "GoldenPidgey",
-          "rank": 341,
+          "rank": 355,
           "male": 4,
           "female": 3,
           "genderless": 0,
@@ -2639,7 +2783,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenArticuno",
-      "rank": 1336,
+      "rank": 1355,
       "male": 0,
       "female": 0,
       "genderless": 380,
@@ -2648,7 +2792,7 @@
       "forms": [
         {
           "name": "GoldenArticuno",
-          "rank": 1336,
+          "rank": 1355,
           "male": 0,
           "female": 0,
           "genderless": 380,
@@ -2662,7 +2806,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenZapdos",
-      "rank": 1143,
+      "rank": 1162,
       "male": 0,
       "female": 0,
       "genderless": 249,
@@ -2671,7 +2815,7 @@
       "forms": [
         {
           "name": "GoldenZapdos",
-          "rank": 1143,
+          "rank": 1162,
           "male": 0,
           "female": 0,
           "genderless": 249,
@@ -2685,7 +2829,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMoltres",
-      "rank": 1120,
+      "rank": 1139,
       "male": 0,
       "female": 0,
       "genderless": 232,
@@ -2694,7 +2838,7 @@
       "forms": [
         {
           "name": "GoldenMoltres",
-          "rank": 1120,
+          "rank": 1139,
           "male": 0,
           "female": 0,
           "genderless": 232,
@@ -2708,7 +2852,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTogepi",
-      "rank": 407,
+      "rank": 420,
       "male": 6,
       "female": 3,
       "genderless": 0,
@@ -2717,7 +2861,7 @@
       "forms": [
         {
           "name": "GoldenTogepi",
-          "rank": 407,
+          "rank": 420,
           "male": 6,
           "female": 3,
           "genderless": 0,
@@ -2731,7 +2875,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenExeggcute",
-      "rank": 407,
+      "rank": 420,
       "male": 5,
       "female": 4,
       "genderless": 0,
@@ -2740,7 +2884,7 @@
       "forms": [
         {
           "name": "GoldenExeggcute",
-          "rank": 407,
+          "rank": 420,
           "male": 5,
           "female": 4,
           "genderless": 0,
@@ -2754,7 +2898,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRockruff",
-      "rank": 1001,
+      "rank": 1013,
       "male": 85,
       "female": 61,
       "genderless": 0,
@@ -2763,7 +2907,7 @@
       "forms": [
         {
           "name": "GoldenRockruff",
-          "rank": 1001,
+          "rank": 1013,
           "male": 85,
           "female": 61,
           "genderless": 0,
@@ -2777,7 +2921,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMrMime",
-      "rank": 1022,
+      "rank": 1037,
       "male": 74,
       "female": 66,
       "genderless": 0,
@@ -2786,7 +2930,7 @@
       "forms": [
         {
           "name": "GoldenMrMime",
-          "rank": 1022,
+          "rank": 1037,
           "male": 74,
           "female": 66,
           "genderless": 0,
@@ -2800,7 +2944,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMime Jr.",
-      "rank": 609,
+      "rank": 623,
       "male": 8,
       "female": 7,
       "genderless": 0,
@@ -2809,7 +2953,7 @@
       "forms": [
         {
           "name": "GoldenMime Jr.",
-          "rank": 609,
+          "rank": 623,
           "male": 8,
           "female": 7,
           "genderless": 0,
@@ -2823,7 +2967,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHorsea",
-      "rank": 383,
+      "rank": 397,
       "male": 3,
       "female": 5,
       "genderless": 0,
@@ -2832,7 +2976,7 @@
       "forms": [
         {
           "name": "GoldenHorsea",
-          "rank": 383,
+          "rank": 397,
           "male": 3,
           "female": 5,
           "genderless": 0,
@@ -2846,21 +2990,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSandygast",
-      "rank": 2543,
-      "male": 3196,
+      "rank": 2563,
+      "male": 3198,
       "female": 2211,
       "genderless": 0,
       "ungendered": 0,
-      "total": 5407,
+      "total": 5409,
       "forms": [
         {
           "name": "GoldenSandygast",
-          "rank": 2543,
-          "male": 3196,
+          "rank": 2563,
+          "male": 3198,
           "female": 2211,
           "genderless": 0,
           "ungendered": 0,
-          "total": 5407
+          "total": 5409
         }
       ]
     },
@@ -2869,7 +3013,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDucklett",
-      "rank": 407,
+      "rank": 420,
       "male": 4,
       "female": 5,
       "genderless": 0,
@@ -2878,7 +3022,7 @@
       "forms": [
         {
           "name": "GoldenDucklett",
-          "rank": 407,
+          "rank": 420,
           "male": 4,
           "female": 5,
           "genderless": 0,
@@ -2892,7 +3036,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSandshrew",
-      "rank": 1208,
+      "rank": 1228,
       "male": 137,
       "female": 131,
       "genderless": 1,
@@ -2901,7 +3045,7 @@
       "forms": [
         {
           "name": "GoldenSandshrew",
-          "rank": 1208,
+          "rank": 1228,
           "male": 137,
           "female": 131,
           "genderless": 1,
@@ -2915,7 +3059,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSandshrew (Alola)",
-      "rank": 765,
+      "rank": 779,
       "male": 14,
       "female": 17,
       "genderless": 0,
@@ -2924,7 +3068,7 @@
       "forms": [
         {
           "name": "GoldenSandshrew (Alola)",
-          "rank": 765,
+          "rank": 779,
           "male": 14,
           "female": 17,
           "genderless": 0,
@@ -2938,7 +3082,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRayquaza",
-      "rank": 1518,
+      "rank": 1538,
       "male": 0,
       "female": 0,
       "genderless": 580,
@@ -2947,7 +3091,7 @@
       "forms": [
         {
           "name": "GoldenRayquaza",
-          "rank": 1518,
+          "rank": 1538,
           "male": 0,
           "female": 0,
           "genderless": 580,
@@ -2961,7 +3105,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTogedemaru",
-      "rank": 946,
+      "rank": 960,
       "male": 57,
       "female": 57,
       "genderless": 0,
@@ -2970,7 +3114,7 @@
       "forms": [
         {
           "name": "GoldenTogedemaru",
-          "rank": 946,
+          "rank": 960,
           "male": 57,
           "female": 57,
           "genderless": 0,
@@ -2984,21 +3128,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenKlefki",
-      "rank": 1486,
-      "male": 276,
+      "rank": 1507,
+      "male": 277,
       "female": 276,
       "genderless": 0,
       "ungendered": 0,
-      "total": 552,
+      "total": 553,
       "forms": [
         {
           "name": "GoldenKlefki",
-          "rank": 1486,
-          "male": 276,
+          "rank": 1507,
+          "male": 277,
           "female": 276,
           "genderless": 0,
           "ungendered": 0,
-          "total": 552
+          "total": 553
         }
       ]
     },
@@ -3007,21 +3151,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRowlet",
-      "rank": 1368,
-      "male": 363,
-      "female": 67,
+      "rank": 1396,
+      "male": 367,
+      "female": 68,
       "genderless": 0,
       "ungendered": 0,
-      "total": 430,
+      "total": 435,
       "forms": [
         {
           "name": "GoldenRowlet",
-          "rank": 1368,
-          "male": 363,
-          "female": 67,
+          "rank": 1396,
+          "male": 367,
+          "female": 68,
           "genderless": 0,
           "ungendered": 0,
-          "total": 430
+          "total": 435
         }
       ]
     },
@@ -3030,7 +3174,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLitten",
-      "rank": 1409,
+      "rank": 1428,
       "male": 410,
       "female": 58,
       "genderless": 0,
@@ -3039,7 +3183,7 @@
       "forms": [
         {
           "name": "GoldenLitten",
-          "rank": 1409,
+          "rank": 1428,
           "male": 410,
           "female": 58,
           "genderless": 0,
@@ -3053,7 +3197,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPopplio",
-      "rank": 1372,
+      "rank": 1390,
       "male": 386,
       "female": 45,
       "genderless": 0,
@@ -3062,7 +3206,7 @@
       "forms": [
         {
           "name": "GoldenPopplio",
-          "rank": 1372,
+          "rank": 1390,
           "male": 386,
           "female": 45,
           "genderless": 0,
@@ -3076,7 +3220,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenComfey",
-      "rank": 466,
+      "rank": 478,
       "male": 7,
       "female": 4,
       "genderless": 0,
@@ -3085,7 +3229,7 @@
       "forms": [
         {
           "name": "GoldenComfey",
-          "rank": 466,
+          "rank": 478,
           "male": 7,
           "female": 4,
           "genderless": 0,
@@ -3099,7 +3243,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenEspurr",
-      "rank": 1077,
+      "rank": 1095,
       "male": 98,
       "female": 102,
       "genderless": 0,
@@ -3108,7 +3252,7 @@
       "forms": [
         {
           "name": "GoldenEspurr",
-          "rank": 1077,
+          "rank": 1095,
           "male": 98,
           "female": 102,
           "genderless": 0,
@@ -3122,7 +3266,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMurkrow",
-      "rank": 1075,
+      "rank": 1093,
       "male": 74,
       "female": 81,
       "genderless": 0,
@@ -3131,7 +3275,7 @@
       "forms": [
         {
           "name": "GoldenMurkrow",
-          "rank": 1075,
+          "rank": 1093,
           "male": 74,
           "female": 81,
           "genderless": 0,
@@ -3145,7 +3289,7 @@
       "found": true,
       "matched_mode": "forms_aggregate",
       "matched_name": "GoldenHoopa (Unbound)",
-      "rank": 88,
+      "rank": 94,
       "male": 0,
       "female": 0,
       "genderless": 7,
@@ -3154,7 +3298,7 @@
       "forms": [
         {
           "name": "GoldenHoopa (Unbound)",
-          "rank": 88,
+          "rank": 94,
           "male": 0,
           "female": 0,
           "genderless": 2,
@@ -3163,7 +3307,7 @@
         },
         {
           "name": "GoldenHoopa (Confined)",
-          "rank": 251,
+          "rank": 264,
           "male": 0,
           "female": 0,
           "genderless": 5,
@@ -3177,7 +3321,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSkiddo",
-      "rank": 1144,
+      "rank": 1164,
       "male": 129,
       "female": 134,
       "genderless": 0,
@@ -3186,7 +3330,7 @@
       "forms": [
         {
           "name": "GoldenSkiddo",
-          "rank": 1144,
+          "rank": 1164,
           "male": 129,
           "female": 134,
           "genderless": 0,
@@ -3200,7 +3344,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTotodile",
-      "rank": 1445,
+      "rank": 1466,
       "male": 256,
       "female": 150,
       "genderless": 0,
@@ -3209,7 +3353,7 @@
       "forms": [
         {
           "name": "GoldenTotodile",
-          "rank": 1445,
+          "rank": 1466,
           "male": 256,
           "female": 150,
           "genderless": 0,
@@ -3223,7 +3367,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPlusle",
-      "rank": 1474,
+      "rank": 1494,
       "male": 269,
       "female": 272,
       "genderless": 0,
@@ -3232,7 +3376,7 @@
       "forms": [
         {
           "name": "GoldenPlusle",
-          "rank": 1474,
+          "rank": 1494,
           "male": 269,
           "female": 272,
           "genderless": 0,
@@ -3246,7 +3390,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMinun",
-      "rank": 1491,
+      "rank": 1509,
       "male": 283,
       "female": 277,
       "genderless": 0,
@@ -3255,7 +3399,7 @@
       "forms": [
         {
           "name": "GoldenMinun",
-          "rank": 1491,
+          "rank": 1509,
           "male": 283,
           "female": 277,
           "genderless": 0,
@@ -3269,7 +3413,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCherubi",
-      "rank": 658,
+      "rank": 672,
       "male": 13,
       "female": 12,
       "genderless": 0,
@@ -3278,7 +3422,7 @@
       "forms": [
         {
           "name": "GoldenCherubi",
-          "rank": 658,
+          "rank": 672,
           "male": 13,
           "female": 12,
           "genderless": 0,
@@ -3292,7 +3436,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHonedge",
-      "rank": 918,
+      "rank": 932,
       "male": 55,
       "female": 49,
       "genderless": 0,
@@ -3301,7 +3445,7 @@
       "forms": [
         {
           "name": "GoldenHonedge",
-          "rank": 918,
+          "rank": 932,
           "male": 55,
           "female": 49,
           "genderless": 0,
@@ -3315,21 +3459,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDeino",
-      "rank": 1098,
-      "male": 112,
+      "rank": 1114,
+      "male": 111,
       "female": 103,
       "genderless": 0,
       "ungendered": 0,
-      "total": 215,
+      "total": 214,
       "forms": [
         {
           "name": "GoldenDeino",
-          "rank": 1098,
-          "male": 112,
+          "rank": 1114,
+          "male": 111,
           "female": 103,
           "genderless": 0,
           "ungendered": 0,
-          "total": 215
+          "total": 214
         }
       ]
     },
@@ -3338,7 +3482,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenZubat",
-      "rank": 782,
+      "rank": 795,
       "male": 22,
       "female": 24,
       "genderless": 0,
@@ -3347,7 +3491,7 @@
       "forms": [
         {
           "name": "GoldenZubat",
-          "rank": 782,
+          "rank": 795,
           "male": 22,
           "female": 24,
           "genderless": 0,
@@ -3361,7 +3505,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTurtwig",
-      "rank": 1117,
+      "rank": 1136,
       "male": 113,
       "female": 127,
       "genderless": 0,
@@ -3370,7 +3514,7 @@
       "forms": [
         {
           "name": "GoldenTurtwig",
-          "rank": 1117,
+          "rank": 1136,
           "male": 113,
           "female": 127,
           "genderless": 0,
@@ -3384,7 +3528,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenChimchar",
-      "rank": 1182,
+      "rank": 1201,
       "male": 148,
       "female": 141,
       "genderless": 0,
@@ -3393,7 +3537,7 @@
       "forms": [
         {
           "name": "GoldenChimchar",
-          "rank": 1182,
+          "rank": 1201,
           "male": 148,
           "female": 141,
           "genderless": 0,
@@ -3407,7 +3551,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPiplup",
-      "rank": 1158,
+      "rank": 1175,
       "male": 137,
       "female": 133,
       "genderless": 0,
@@ -3416,7 +3560,7 @@
       "forms": [
         {
           "name": "GoldenPiplup",
-          "rank": 1158,
+          "rank": 1175,
           "male": 137,
           "female": 133,
           "genderless": 0,
@@ -3430,7 +3574,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMunna",
-      "rank": 609,
+      "rank": 623,
       "male": 13,
       "female": 7,
       "genderless": 0,
@@ -3439,7 +3583,7 @@
       "forms": [
         {
           "name": "GoldenMunna",
-          "rank": 609,
+          "rank": 623,
           "male": 13,
           "female": 7,
           "genderless": 0,
@@ -3453,7 +3597,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenVulpix (Alola)",
-      "rank": 1230,
+      "rank": 1249,
       "male": 119,
       "female": 171,
       "genderless": 0,
@@ -3462,7 +3606,7 @@
       "forms": [
         {
           "name": "GoldenVulpix (Alola)",
-          "rank": 1230,
+          "rank": 1249,
           "male": 119,
           "female": 171,
           "genderless": 0,
@@ -3476,21 +3620,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTropius",
-      "rank": 1053,
-      "male": 76,
+      "rank": 1069,
+      "male": 75,
       "female": 86,
       "genderless": 0,
       "ungendered": 20,
-      "total": 182,
+      "total": 181,
       "forms": [
         {
           "name": "GoldenTropius",
-          "rank": 1053,
-          "male": 76,
+          "rank": 1069,
+          "male": 75,
           "female": 86,
           "genderless": 0,
           "ungendered": 20,
-          "total": 182
+          "total": 181
         }
       ]
     },
@@ -3499,7 +3643,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPumpkaboo (Small)",
-      "rank": 1272,
+      "rank": 1292,
       "male": 171,
       "female": 179,
       "genderless": 0,
@@ -3508,7 +3652,7 @@
       "forms": [
         {
           "name": "GoldenPumpkaboo (Small)",
-          "rank": 1272,
+          "rank": 1292,
           "male": 171,
           "female": 179,
           "genderless": 0,
@@ -3522,7 +3666,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPumpkaboo (Average)",
-      "rank": 1152,
+      "rank": 1172,
       "male": 138,
       "female": 128,
       "genderless": 0,
@@ -3531,7 +3675,7 @@
       "forms": [
         {
           "name": "GoldenPumpkaboo (Average)",
-          "rank": 1152,
+          "rank": 1172,
           "male": 138,
           "female": 128,
           "genderless": 0,
@@ -3545,7 +3689,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPumpkaboo (Large)",
-      "rank": 1084,
+      "rank": 1102,
       "male": 113,
       "female": 90,
       "genderless": 0,
@@ -3554,7 +3698,7 @@
       "forms": [
         {
           "name": "GoldenPumpkaboo (Large)",
-          "rank": 1084,
+          "rank": 1102,
           "male": 113,
           "female": 90,
           "genderless": 0,
@@ -3568,7 +3712,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPumpkaboo (Super)",
-      "rank": 1007,
+      "rank": 1021,
       "male": 81,
       "female": 70,
       "genderless": 0,
@@ -3577,7 +3721,7 @@
       "forms": [
         {
           "name": "GoldenPumpkaboo (Super)",
-          "rank": 1007,
+          "rank": 1021,
           "male": 81,
           "female": 70,
           "genderless": 0,
@@ -3591,7 +3735,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPawniard",
-      "rank": 1375,
+      "rank": 1394,
       "male": 224,
       "female": 209,
       "genderless": 0,
@@ -3600,7 +3744,7 @@
       "forms": [
         {
           "name": "GoldenPawniard",
-          "rank": 1375,
+          "rank": 1394,
           "male": 224,
           "female": 209,
           "genderless": 0,
@@ -3614,7 +3758,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenWeedle",
-      "rank": 1457,
+      "rank": 1477,
       "male": 220,
       "female": 214,
       "genderless": 0,
@@ -3623,7 +3767,7 @@
       "forms": [
         {
           "name": "GoldenWeedle",
-          "rank": 1457,
+          "rank": 1477,
           "male": 220,
           "female": 214,
           "genderless": 0,
@@ -3637,7 +3781,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCryogonal",
-      "rank": 1061,
+      "rank": 1078,
       "male": 0,
       "female": 0,
       "genderless": 189,
@@ -3646,7 +3790,7 @@
       "forms": [
         {
           "name": "GoldenCryogonal",
-          "rank": 1061,
+          "rank": 1078,
           "male": 0,
           "female": 0,
           "genderless": 189,
@@ -3687,7 +3831,7 @@
         },
         {
           "name": "GoldenDeerling (Spring)",
-          "rank": 88,
+          "rank": 94,
           "male": 1,
           "female": 1,
           "genderless": 0,
@@ -3696,7 +3840,7 @@
         },
         {
           "name": "GoldenDeerling (Autumn)",
-          "rank": 88,
+          "rank": 94,
           "male": 1,
           "female": 1,
           "genderless": 0,
@@ -3710,7 +3854,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDeoxys",
-      "rank": 292,
+      "rank": 307,
       "male": 0,
       "female": 0,
       "genderless": 6,
@@ -3719,7 +3863,7 @@
       "forms": [
         {
           "name": "GoldenDeoxys",
-          "rank": 292,
+          "rank": 307,
           "male": 0,
           "female": 0,
           "genderless": 6,
@@ -3733,7 +3877,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSpritzee",
-      "rank": 987,
+      "rank": 1001,
       "male": 64,
       "female": 73,
       "genderless": 0,
@@ -3742,7 +3886,7 @@
       "forms": [
         {
           "name": "GoldenSpritzee",
-          "rank": 987,
+          "rank": 1001,
           "male": 64,
           "female": 73,
           "genderless": 0,
@@ -3756,7 +3900,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSwirlix",
-      "rank": 1013,
+      "rank": 1029,
       "male": 75,
       "female": 81,
       "genderless": 0,
@@ -3765,7 +3909,7 @@
       "forms": [
         {
           "name": "GoldenSwirlix",
-          "rank": 1013,
+          "rank": 1029,
           "male": 75,
           "female": 81,
           "genderless": 0,
@@ -3779,7 +3923,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCaterpie",
-      "rank": 984,
+      "rank": 998,
       "male": 53,
       "female": 43,
       "genderless": 0,
@@ -3788,7 +3932,7 @@
       "forms": [
         {
           "name": "GoldenCaterpie",
-          "rank": 984,
+          "rank": 998,
           "male": 53,
           "female": 43,
           "genderless": 0,
@@ -3802,7 +3946,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSneasel",
-      "rank": 1249,
+      "rank": 1269,
       "male": 145,
       "female": 100,
       "genderless": 0,
@@ -3811,7 +3955,7 @@
       "forms": [
         {
           "name": "GoldenSneasel",
-          "rank": 1249,
+          "rank": 1269,
           "male": 145,
           "female": 100,
           "genderless": 0,
@@ -3825,7 +3969,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSneasel (Hisui)",
-      "rank": 637,
+      "rank": 650,
       "male": 10,
       "female": 6,
       "genderless": 0,
@@ -3834,7 +3978,7 @@
       "forms": [
         {
           "name": "GoldenSneasel (Hisui)",
-          "rank": 637,
+          "rank": 650,
           "male": 10,
           "female": 6,
           "genderless": 0,
@@ -3848,7 +3992,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDhelmise",
-      "rank": 1093,
+      "rank": 1111,
       "male": 0,
       "female": 0,
       "genderless": 212,
@@ -3857,7 +4001,7 @@
       "forms": [
         {
           "name": "GoldenDhelmise",
-          "rank": 1093,
+          "rank": 1111,
           "male": 0,
           "female": 0,
           "genderless": 212,
@@ -3871,7 +4015,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPonyta",
-      "rank": 1207,
+      "rank": 1227,
       "male": 118,
       "female": 127,
       "genderless": 1,
@@ -3880,7 +4024,7 @@
       "forms": [
         {
           "name": "GoldenPonyta",
-          "rank": 1207,
+          "rank": 1227,
           "male": 118,
           "female": 127,
           "genderless": 1,
@@ -3894,7 +4038,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPonyta (Galar)",
-      "rank": 1287,
+      "rank": 1308,
       "male": 141,
       "female": 141,
       "genderless": 0,
@@ -3903,7 +4047,7 @@
       "forms": [
         {
           "name": "GoldenPonyta (Galar)",
-          "rank": 1287,
+          "rank": 1308,
           "male": 141,
           "female": 141,
           "genderless": 0,
@@ -3917,7 +4061,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenArchen",
-      "rank": 1300,
+      "rank": 1320,
       "male": 196,
       "female": 173,
       "genderless": 0,
@@ -3926,7 +4070,7 @@
       "forms": [
         {
           "name": "GoldenArchen",
-          "rank": 1300,
+          "rank": 1320,
           "male": 196,
           "female": 173,
           "genderless": 0,
@@ -3940,7 +4084,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBidoof",
-      "rank": 907,
+      "rank": 921,
       "male": 48,
       "female": 49,
       "genderless": 0,
@@ -3949,7 +4093,7 @@
       "forms": [
         {
           "name": "GoldenBidoof",
-          "rank": 907,
+          "rank": 921,
           "male": 48,
           "female": 49,
           "genderless": 0,
@@ -3963,7 +4107,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDiancie",
-      "rank": 1259,
+      "rank": 1278,
       "male": 0,
       "female": 0,
       "genderless": 340,
@@ -3972,7 +4116,7 @@
       "forms": [
         {
           "name": "GoldenDiancie",
-          "rank": 1259,
+          "rank": 1278,
           "male": 0,
           "female": 0,
           "genderless": 340,
@@ -3986,7 +4130,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTeddiursa",
-      "rank": 1187,
+      "rank": 1207,
       "male": 96,
       "female": 91,
       "genderless": 0,
@@ -3995,7 +4139,7 @@
       "forms": [
         {
           "name": "GoldenTeddiursa",
-          "rank": 1187,
+          "rank": 1207,
           "male": 96,
           "female": 91,
           "genderless": 0,
@@ -4009,7 +4153,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAerodactyl",
-      "rank": 1117,
+      "rank": 1136,
       "male": 114,
       "female": 48,
       "genderless": 0,
@@ -4018,7 +4162,7 @@
       "forms": [
         {
           "name": "GoldenAerodactyl",
-          "rank": 1117,
+          "rank": 1136,
           "male": 114,
           "female": 48,
           "genderless": 0,
@@ -4032,7 +4176,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSinistea",
-      "rank": 292,
+      "rank": 307,
       "male": 0,
       "female": 0,
       "genderless": 6,
@@ -4041,7 +4185,7 @@
       "forms": [
         {
           "name": "GoldenSinistea",
-          "rank": 292,
+          "rank": 307,
           "male": 0,
           "female": 0,
           "genderless": 6,
@@ -4055,7 +4199,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenZorua (Hisui)",
-      "rank": 935,
+      "rank": 949,
       "male": 95,
       "female": 15,
       "genderless": 0,
@@ -4064,7 +4208,7 @@
       "forms": [
         {
           "name": "GoldenZorua (Hisui)",
-          "rank": 935,
+          "rank": 949,
           "male": 95,
           "female": 15,
           "genderless": 0,
@@ -4078,7 +4222,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenKangaskhan",
-      "rank": 1579,
+      "rank": 1597,
       "male": 0,
       "female": 570,
       "genderless": 110,
@@ -4087,7 +4231,7 @@
       "forms": [
         {
           "name": "GoldenKangaskhan",
-          "rank": 1579,
+          "rank": 1597,
           "male": 0,
           "female": 570,
           "genderless": 110,
@@ -4101,7 +4245,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenStantler",
-      "rank": 1483,
+      "rank": 1504,
       "male": 209,
       "female": 212,
       "genderless": 0,
@@ -4110,7 +4254,7 @@
       "forms": [
         {
           "name": "GoldenStantler",
-          "rank": 1483,
+          "rank": 1504,
           "male": 209,
           "female": 212,
           "genderless": 0,
@@ -4124,7 +4268,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMeowth (Alola)",
-      "rank": 918,
+      "rank": 932,
       "male": 51,
       "female": 53,
       "genderless": 0,
@@ -4133,7 +4277,7 @@
       "forms": [
         {
           "name": "GoldenMeowth (Alola)",
-          "rank": 918,
+          "rank": 932,
           "male": 51,
           "female": 53,
           "genderless": 0,
@@ -4147,7 +4291,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPhione",
-      "rank": 579,
+      "rank": 593,
       "male": 0,
       "female": 0,
       "genderless": 18,
@@ -4156,7 +4300,7 @@
       "forms": [
         {
           "name": "GoldenPhione",
-          "rank": 579,
+          "rank": 593,
           "male": 0,
           "female": 0,
           "genderless": 18,
@@ -4170,7 +4314,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAudino",
-      "rank": 1379,
+      "rank": 1398,
       "male": 220,
       "female": 216,
       "genderless": 0,
@@ -4179,7 +4323,7 @@
       "forms": [
         {
           "name": "GoldenAudino",
-          "rank": 1379,
+          "rank": 1398,
           "male": 220,
           "female": 216,
           "genderless": 0,
@@ -4193,7 +4337,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGossifleur",
-      "rank": 1032,
+      "rank": 1048,
       "male": 76,
       "female": 88,
       "genderless": 0,
@@ -4202,7 +4346,7 @@
       "forms": [
         {
           "name": "GoldenGossifleur",
-          "rank": 1032,
+          "rank": 1048,
           "male": 76,
           "female": 88,
           "genderless": 0,
@@ -4216,7 +4360,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSkwovet",
-      "rank": 752,
+      "rank": 767,
       "male": 16,
       "female": 24,
       "genderless": 0,
@@ -4225,7 +4369,7 @@
       "forms": [
         {
           "name": "GoldenSkwovet",
-          "rank": 752,
+          "rank": 767,
           "male": 16,
           "female": 24,
           "genderless": 0,
@@ -4239,7 +4383,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGrookey",
-      "rank": 1564,
+      "rank": 1585,
       "male": 575,
       "female": 90,
       "genderless": 0,
@@ -4248,7 +4392,7 @@
       "forms": [
         {
           "name": "GoldenGrookey",
-          "rank": 1564,
+          "rank": 1585,
           "male": 575,
           "female": 90,
           "genderless": 0,
@@ -4262,7 +4406,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenScorbunny",
-      "rank": 1202,
+      "rank": 1222,
       "male": 193,
       "female": 111,
       "genderless": 0,
@@ -4271,7 +4415,7 @@
       "forms": [
         {
           "name": "GoldenScorbunny",
-          "rank": 1202,
+          "rank": 1222,
           "male": 193,
           "female": 111,
           "genderless": 0,
@@ -4285,7 +4429,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSobble",
-      "rank": 1087,
+      "rank": 1105,
       "male": 123,
       "female": 83,
       "genderless": 0,
@@ -4294,7 +4438,7 @@
       "forms": [
         {
           "name": "GoldenSobble",
-          "rank": 1087,
+          "rank": 1105,
           "male": 123,
           "female": 83,
           "genderless": 0,
@@ -4308,21 +4452,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenNickit",
-      "rank": 665,
+      "rank": 696,
       "male": 13,
-      "female": 14,
+      "female": 16,
       "genderless": 0,
       "ungendered": 0,
-      "total": 27,
+      "total": 29,
       "forms": [
         {
           "name": "GoldenNickit",
-          "rank": 665,
+          "rank": 696,
           "male": 13,
-          "female": 14,
+          "female": 16,
           "genderless": 0,
           "ungendered": 0,
-          "total": 27
+          "total": 29
         }
       ]
     },
@@ -4331,7 +4475,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTapu Fini",
-      "rank": 165,
+      "rank": 172,
       "male": 0,
       "female": 0,
       "genderless": 3,
@@ -4340,7 +4484,7 @@
       "forms": [
         {
           "name": "GoldenTapu Fini",
-          "rank": 165,
+          "rank": 172,
           "male": 0,
           "female": 0,
           "genderless": 3,
@@ -4354,7 +4498,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTapu Bulu",
-      "rank": 165,
+      "rank": 172,
       "male": 0,
       "female": 0,
       "genderless": 3,
@@ -4363,7 +4507,7 @@
       "forms": [
         {
           "name": "GoldenTapu Bulu",
-          "rank": 165,
+          "rank": 172,
           "male": 0,
           "female": 0,
           "genderless": 3,
@@ -4377,7 +4521,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTapu Koko",
-      "rank": 165,
+      "rank": 172,
       "male": 0,
       "female": 0,
       "genderless": 3,
@@ -4386,7 +4530,7 @@
       "forms": [
         {
           "name": "GoldenTapu Koko",
-          "rank": 165,
+          "rank": 172,
           "male": 0,
           "female": 0,
           "genderless": 3,
@@ -4400,21 +4544,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTapu Lele",
-      "rank": 88,
+      "rank": 172,
       "male": 0,
       "female": 0,
-      "genderless": 2,
+      "genderless": 3,
       "ungendered": 0,
-      "total": 2,
+      "total": 3,
       "forms": [
         {
           "name": "GoldenTapu Lele",
-          "rank": 88,
+          "rank": 172,
           "male": 0,
           "female": 0,
-          "genderless": 2,
+          "genderless": 3,
           "ungendered": 0,
-          "total": 2
+          "total": 3
         }
       ]
     },
@@ -4423,7 +4567,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGligar",
-      "rank": 1219,
+      "rank": 1239,
       "male": 134,
       "female": 131,
       "genderless": 0,
@@ -4432,7 +4576,7 @@
       "forms": [
         {
           "name": "GoldenGligar",
-          "rank": 1219,
+          "rank": 1239,
           "male": 134,
           "female": 131,
           "genderless": 0,
@@ -4448,7 +4592,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLugia",
-      "rank": 88,
+      "rank": 94,
       "male": 0,
       "female": 0,
       "genderless": 0,
@@ -4457,7 +4601,7 @@
       "forms": [
         {
           "name": "GoldenLugia",
-          "rank": 88,
+          "rank": 94,
           "male": 0,
           "female": 0,
           "genderless": 0,
@@ -4471,7 +4615,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenOddish",
-      "rank": 220,
+      "rank": 232,
       "male": 2,
       "female": 0,
       "genderless": 0,
@@ -4480,7 +4624,7 @@
       "forms": [
         {
           "name": "GoldenOddish",
-          "rank": 220,
+          "rank": 232,
           "male": 2,
           "female": 0,
           "genderless": 0,
@@ -4494,7 +4638,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenWobbuffet",
-      "rank": 88,
+      "rank": 94,
       "male": 0,
       "female": 0,
       "genderless": 0,
@@ -4503,7 +4647,7 @@
       "forms": [
         {
           "name": "GoldenWobbuffet",
-          "rank": 88,
+          "rank": 94,
           "male": 0,
           "female": 0,
           "genderless": 0,
@@ -4517,7 +4661,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLapras",
-      "rank": 251,
+      "rank": 264,
       "male": 0,
       "female": 0,
       "genderless": 0,
@@ -4526,7 +4670,7 @@
       "forms": [
         {
           "name": "GoldenLapras",
-          "rank": 251,
+          "rank": 264,
           "male": 0,
           "female": 0,
           "genderless": 0,
@@ -4540,7 +4684,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenScyther",
-      "rank": 292,
+      "rank": 307,
       "male": 1,
       "female": 1,
       "genderless": 0,
@@ -4549,7 +4693,7 @@
       "forms": [
         {
           "name": "GoldenScyther",
-          "rank": 292,
+          "rank": 307,
           "male": 1,
           "female": 1,
           "genderless": 0,
@@ -4563,7 +4707,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHoundour",
-      "rank": 873,
+      "rank": 887,
       "male": 2,
       "female": 4,
       "genderless": 0,
@@ -4572,7 +4716,7 @@
       "forms": [
         {
           "name": "GoldenHoundour",
-          "rank": 873,
+          "rank": 887,
           "male": 2,
           "female": 4,
           "genderless": 0,
@@ -4586,7 +4730,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMeowth",
-      "rank": 1162,
+      "rank": 1181,
       "male": 10,
       "female": 10,
       "genderless": 3,
@@ -4595,7 +4739,7 @@
       "forms": [
         {
           "name": "GoldenMeowth",
-          "rank": 1162,
+          "rank": 1181,
           "male": 10,
           "female": 10,
           "genderless": 3,
@@ -4609,7 +4753,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGloom",
-      "rank": 698,
+      "rank": 711,
       "male": 1,
       "female": 0,
       "genderless": 0,
@@ -4618,7 +4762,7 @@
       "forms": [
         {
           "name": "GoldenGloom",
-          "rank": 698,
+          "rank": 711,
           "male": 1,
           "female": 0,
           "genderless": 0,
@@ -4632,7 +4776,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDelibird",
-      "rank": 971,
+      "rank": 985,
       "male": 7,
       "female": 4,
       "genderless": 0,
@@ -4641,7 +4785,7 @@
       "forms": [
         {
           "name": "GoldenDelibird",
-          "rank": 971,
+          "rank": 985,
           "male": 7,
           "female": 4,
           "genderless": 0,
@@ -4655,7 +4799,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenWooper",
-      "rank": 940,
+      "rank": 954,
       "male": 3,
       "female": 5,
       "genderless": 0,
@@ -4664,7 +4808,7 @@
       "forms": [
         {
           "name": "GoldenWooper",
-          "rank": 940,
+          "rank": 954,
           "male": 3,
           "female": 5,
           "genderless": 0,
@@ -4678,7 +4822,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAbsol",
-      "rank": 698,
+      "rank": 711,
       "male": 8,
       "female": 1,
       "genderless": 0,
@@ -4687,7 +4831,7 @@
       "forms": [
         {
           "name": "GoldenAbsol",
-          "rank": 698,
+          "rank": 711,
           "male": 8,
           "female": 1,
           "genderless": 0,
@@ -4701,21 +4845,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHeracross",
-      "rank": 840,
+      "rank": 857,
       "male": 10,
       "female": 5,
       "genderless": 0,
-      "ungendered": 50,
-      "total": 65,
+      "ungendered": 51,
+      "total": 66,
       "forms": [
         {
           "name": "GoldenHeracross",
-          "rank": 840,
+          "rank": 857,
           "male": 10,
           "female": 5,
           "genderless": 0,
-          "ungendered": 50,
-          "total": 65
+          "ungendered": 51,
+          "total": 66
         }
       ]
     },
@@ -4724,21 +4868,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSudowoodo",
-      "rank": 1171,
+      "rank": 1192,
       "male": 10,
       "female": 8,
       "genderless": 0,
-      "ungendered": 259,
-      "total": 277,
+      "ungendered": 263,
+      "total": 281,
       "forms": [
         {
           "name": "GoldenSudowoodo",
-          "rank": 1171,
+          "rank": 1192,
           "male": 10,
           "female": 8,
           "genderless": 0,
-          "ungendered": 259,
-          "total": 277
+          "ungendered": 263,
+          "total": 281
         }
       ]
     },
@@ -4747,21 +4891,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFarfetchd",
-      "rank": 1101,
+      "rank": 1122,
       "male": 17,
       "female": 11,
       "genderless": 1,
-      "ungendered": 190,
-      "total": 219,
+      "ungendered": 192,
+      "total": 221,
       "forms": [
         {
           "name": "GoldenFarfetchd",
-          "rank": 1101,
+          "rank": 1122,
           "male": 17,
           "female": 11,
           "genderless": 1,
-          "ungendered": 190,
-          "total": 219
+          "ungendered": 192,
+          "total": 221
         }
       ]
     },
@@ -4770,7 +4914,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSnorlax",
-      "rank": 1068,
+      "rank": 1085,
       "male": 130,
       "female": 34,
       "genderless": 0,
@@ -4779,7 +4923,7 @@
       "forms": [
         {
           "name": "GoldenSnorlax",
-          "rank": 1068,
+          "rank": 1085,
           "male": 130,
           "female": 34,
           "genderless": 0,
@@ -4793,21 +4937,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMawile",
-      "rank": 1096,
-      "male": 103,
+      "rank": 1116,
+      "male": 104,
       "female": 88,
       "genderless": 0,
       "ungendered": 23,
-      "total": 214,
+      "total": 215,
       "forms": [
         {
           "name": "GoldenMawile",
-          "rank": 1096,
-          "male": 103,
+          "rank": 1116,
+          "male": 104,
           "female": 88,
           "genderless": 0,
           "ungendered": 23,
-          "total": 214
+          "total": 215
         }
       ]
     },
@@ -4816,21 +4960,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenShroomish",
-      "rank": 1501,
-      "male": 329,
-      "female": 243,
+      "rank": 1532,
+      "male": 334,
+      "female": 252,
       "genderless": 0,
       "ungendered": 0,
-      "total": 572,
+      "total": 586,
       "forms": [
         {
           "name": "GoldenShroomish",
-          "rank": 1501,
-          "male": 329,
-          "female": 243,
+          "rank": 1532,
+          "male": 334,
+          "female": 252,
           "genderless": 0,
           "ungendered": 0,
-          "total": 572
+          "total": 586
         }
       ]
     },
@@ -4839,21 +4983,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMareep",
-      "rank": 1559,
+      "rank": 1579,
       "male": 313,
-      "female": 277,
+      "female": 278,
       "genderless": 0,
       "ungendered": 68,
-      "total": 658,
+      "total": 659,
       "forms": [
         {
           "name": "GoldenMareep",
-          "rank": 1559,
+          "rank": 1579,
           "male": 313,
-          "female": 277,
+          "female": 278,
           "genderless": 0,
           "ungendered": 68,
-          "total": 658
+          "total": 659
         }
       ]
     },
@@ -4862,21 +5006,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMiltank",
-      "rank": 1226,
+      "rank": 1249,
       "male": 0,
-      "female": 316,
+      "female": 317,
       "genderless": 0,
       "ungendered": 6,
-      "total": 322,
+      "total": 323,
       "forms": [
         {
           "name": "GoldenMiltank",
-          "rank": 1226,
+          "rank": 1249,
           "male": 0,
-          "female": 316,
+          "female": 317,
           "genderless": 0,
           "ungendered": 6,
-          "total": 322
+          "total": 323
         }
       ]
     },
@@ -4885,7 +5029,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenKabuto",
-      "rank": 1220,
+      "rank": 1240,
       "male": 194,
       "female": 66,
       "genderless": 0,
@@ -4894,7 +5038,7 @@
       "forms": [
         {
           "name": "GoldenKabuto",
-          "rank": 1220,
+          "rank": 1240,
           "male": 194,
           "female": 66,
           "genderless": 0,
@@ -4908,21 +5052,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGastly",
-      "rank": 1612,
+      "rank": 1631,
       "male": 401,
       "female": 270,
       "genderless": 0,
-      "ungendered": 84,
-      "total": 755,
+      "ungendered": 85,
+      "total": 756,
       "forms": [
         {
           "name": "GoldenGastly",
-          "rank": 1612,
+          "rank": 1631,
           "male": 401,
           "female": 270,
           "genderless": 0,
-          "ungendered": 84,
-          "total": 755
+          "ungendered": 85,
+          "total": 756
         }
       ]
     },
@@ -4931,7 +5075,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSpheal",
-      "rank": 1633,
+      "rank": 1654,
       "male": 421,
       "female": 313,
       "genderless": 0,
@@ -4940,7 +5084,7 @@
       "forms": [
         {
           "name": "GoldenSpheal",
-          "rank": 1633,
+          "rank": 1654,
           "male": 421,
           "female": 313,
           "genderless": 0,
@@ -4954,21 +5098,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSlowpoke",
-      "rank": 1409,
-      "male": 208,
-      "female": 260,
+      "rank": 1430,
+      "male": 209,
+      "female": 261,
       "genderless": 0,
       "ungendered": 0,
-      "total": 468,
+      "total": 470,
       "forms": [
         {
           "name": "GoldenSlowpoke",
-          "rank": 1409,
-          "male": 208,
-          "female": 260,
+          "rank": 1430,
+          "male": 209,
+          "female": 261,
           "genderless": 0,
           "ungendered": 0,
-          "total": 468
+          "total": 470
         }
       ]
     },
@@ -4977,21 +5121,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenShuckle",
-      "rank": 1049,
+      "rank": 1065,
       "male": 0,
       "female": 0,
       "genderless": 0,
-      "ungendered": 177,
-      "total": 177,
+      "ungendered": 178,
+      "total": 178,
       "forms": [
         {
           "name": "GoldenShuckle",
-          "rank": 1049,
+          "rank": 1065,
           "male": 0,
           "female": 0,
           "genderless": 0,
-          "ungendered": 177,
-          "total": 177
+          "ungendered": 178,
+          "total": 178
         }
       ]
     },
@@ -5000,7 +5144,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCharmander",
-      "rank": 1346,
+      "rank": 1365,
       "male": 203,
       "female": 36,
       "genderless": 2,
@@ -5009,7 +5153,7 @@
       "forms": [
         {
           "name": "GoldenCharmander",
-          "rank": 1346,
+          "rank": 1365,
           "male": 203,
           "female": 36,
           "genderless": 2,
@@ -5023,21 +5167,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenVulpix",
-      "rank": 1598,
+      "rank": 1618,
       "male": 266,
       "female": 340,
       "genderless": 0,
-      "ungendered": 127,
-      "total": 733,
+      "ungendered": 128,
+      "total": 734,
       "forms": [
         {
           "name": "GoldenVulpix",
-          "rank": 1598,
+          "rank": 1618,
           "male": 266,
           "female": 340,
           "genderless": 0,
-          "ungendered": 127,
-          "total": 733
+          "ungendered": 128,
+          "total": 734
         }
       ]
     },
@@ -5046,7 +5190,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPoochyena",
-      "rank": 1511,
+      "rank": 1530,
       "male": 394,
       "female": 187,
       "genderless": 0,
@@ -5055,7 +5199,7 @@
       "forms": [
         {
           "name": "GoldenPoochyena",
-          "rank": 1511,
+          "rank": 1530,
           "male": 394,
           "female": 187,
           "genderless": 0,
@@ -5069,21 +5213,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBeldum",
-      "rank": 1232,
+      "rank": 1257,
       "male": 0,
       "female": 0,
-      "genderless": 306,
+      "genderless": 310,
       "ungendered": 18,
-      "total": 324,
+      "total": 328,
       "forms": [
         {
           "name": "GoldenBeldum",
-          "rank": 1232,
+          "rank": 1257,
           "male": 0,
           "female": 0,
-          "genderless": 306,
+          "genderless": 310,
           "ungendered": 18,
-          "total": 324
+          "total": 328
         }
       ]
     },
@@ -5092,21 +5236,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRiolu",
-      "rank": 1303,
-      "male": 286,
+      "rank": 1323,
+      "male": 287,
       "female": 85,
       "genderless": 0,
       "ungendered": 0,
-      "total": 371,
+      "total": 372,
       "forms": [
         {
           "name": "GoldenRiolu",
-          "rank": 1303,
-          "male": 286,
+          "rank": 1323,
+          "male": 287,
           "female": 85,
           "genderless": 0,
           "ungendered": 0,
-          "total": 371
+          "total": 372
         }
       ]
     },
@@ -5115,21 +5259,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAron",
-      "rank": 1617,
-      "male": 388,
+      "rank": 1637,
+      "male": 390,
       "female": 340,
       "genderless": 0,
       "ungendered": 33,
-      "total": 761,
+      "total": 763,
       "forms": [
         {
           "name": "GoldenAron",
-          "rank": 1617,
-          "male": 388,
+          "rank": 1637,
+          "male": 390,
           "female": 340,
           "genderless": 0,
           "ungendered": 33,
-          "total": 761
+          "total": 763
         }
       ]
     },
@@ -5138,7 +5282,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGeodude",
-      "rank": 1503,
+      "rank": 1521,
       "male": 306,
       "female": 243,
       "genderless": 0,
@@ -5147,7 +5291,7 @@
       "forms": [
         {
           "name": "GoldenGeodude",
-          "rank": 1503,
+          "rank": 1521,
           "male": 306,
           "female": 243,
           "genderless": 0,
@@ -5161,21 +5305,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSunkern",
-      "rank": 1420,
+      "rank": 1441,
       "male": 211,
-      "female": 216,
+      "female": 217,
       "genderless": 0,
       "ungendered": 52,
-      "total": 479,
+      "total": 480,
       "forms": [
         {
           "name": "GoldenSunkern",
-          "rank": 1420,
+          "rank": 1441,
           "male": 211,
-          "female": 216,
+          "female": 217,
           "genderless": 0,
           "ungendered": 52,
-          "total": 479
+          "total": 480
         }
       ]
     },
@@ -5184,7 +5328,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLotad",
-      "rank": 1736,
+      "rank": 1755,
       "male": 504,
       "female": 514,
       "genderless": 0,
@@ -5193,7 +5337,7 @@
       "forms": [
         {
           "name": "GoldenLotad",
-          "rank": 1736,
+          "rank": 1755,
           "male": 504,
           "female": 514,
           "genderless": 0,
@@ -5207,21 +5351,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDratini",
-      "rank": 1906,
-      "male": 926,
+      "rank": 1925,
+      "male": 929,
       "female": 654,
       "genderless": 0,
       "ungendered": 150,
-      "total": 1730,
+      "total": 1733,
       "forms": [
         {
           "name": "GoldenDratini",
-          "rank": 1906,
-          "male": 926,
+          "rank": 1925,
+          "male": 929,
           "female": 654,
           "genderless": 0,
           "ungendered": 150,
-          "total": 1730
+          "total": 1733
         }
       ]
     },
@@ -5230,7 +5374,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMudkip",
-      "rank": 596,
+      "rank": 609,
       "male": 16,
       "female": 3,
       "genderless": 0,
@@ -5239,7 +5383,7 @@
       "forms": [
         {
           "name": "GoldenMudkip",
-          "rank": 596,
+          "rank": 609,
           "male": 16,
           "female": 3,
           "genderless": 0,
@@ -5253,21 +5397,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRalts",
-      "rank": 1472,
+      "rank": 1493,
       "male": 262,
-      "female": 223,
+      "female": 224,
       "genderless": 0,
       "ungendered": 54,
-      "total": 539,
+      "total": 540,
       "forms": [
         {
           "name": "GoldenRalts",
-          "rank": 1472,
+          "rank": 1493,
           "male": 262,
-          "female": 223,
+          "female": 224,
           "genderless": 0,
           "ungendered": 54,
-          "total": 539
+          "total": 540
         }
       ]
     },
@@ -5276,7 +5420,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPoliwag",
-      "rank": 1432,
+      "rank": 1452,
       "male": 300,
       "female": 128,
       "genderless": 0,
@@ -5285,7 +5429,7 @@
       "forms": [
         {
           "name": "GoldenPoliwag",
-          "rank": 1432,
+          "rank": 1452,
           "male": 300,
           "female": 128,
           "genderless": 0,
@@ -5299,7 +5443,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDuskull",
-      "rank": 622,
+      "rank": 639,
       "male": 9,
       "female": 12,
       "genderless": 0,
@@ -5308,7 +5452,7 @@
       "forms": [
         {
           "name": "GoldenDuskull",
-          "rank": 622,
+          "rank": 639,
           "male": 9,
           "female": 12,
           "genderless": 0,
@@ -5322,21 +5466,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPsyduck",
-      "rank": 1867,
-      "male": 673,
-      "female": 775,
+      "rank": 1886,
+      "male": 676,
+      "female": 776,
       "genderless": 0,
       "ungendered": 70,
-      "total": 1518,
+      "total": 1522,
       "forms": [
         {
           "name": "GoldenPsyduck",
-          "rank": 1867,
-          "male": 673,
-          "female": 775,
+          "rank": 1886,
+          "male": 676,
+          "female": 776,
           "genderless": 0,
           "ungendered": 70,
-          "total": 1518
+          "total": 1522
         }
       ]
     },
@@ -5345,21 +5489,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSnover",
-      "rank": 1675,
+      "rank": 1696,
       "male": 548,
-      "female": 344,
+      "female": 345,
       "genderless": 0,
       "ungendered": 0,
-      "total": 892,
+      "total": 893,
       "forms": [
         {
           "name": "GoldenSnover",
-          "rank": 1675,
+          "rank": 1696,
           "male": 548,
-          "female": 344,
+          "female": 345,
           "genderless": 0,
           "ungendered": 0,
-          "total": 892
+          "total": 893
         }
       ]
     },
@@ -5368,7 +5512,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLarvitar",
-      "rank": 752,
+      "rank": 767,
       "male": 26,
       "female": 14,
       "genderless": 0,
@@ -5377,7 +5521,7 @@
       "forms": [
         {
           "name": "GoldenLarvitar",
-          "rank": 752,
+          "rank": 767,
           "male": 26,
           "female": 14,
           "genderless": 0,
@@ -5391,21 +5535,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCranidos",
-      "rank": 1737,
-      "male": 813,
+      "rank": 1756,
+      "male": 814,
       "female": 282,
       "genderless": 0,
       "ungendered": 0,
-      "total": 1095,
+      "total": 1096,
       "forms": [
         {
           "name": "GoldenCranidos",
-          "rank": 1737,
-          "male": 813,
+          "rank": 1756,
+          "male": 814,
           "female": 282,
           "genderless": 0,
           "ungendered": 0,
-          "total": 1095
+          "total": 1096
         }
       ]
     },
@@ -5414,7 +5558,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAbra",
-      "rank": 1332,
+      "rank": 1352,
       "male": 285,
       "female": 90,
       "genderless": 0,
@@ -5423,7 +5567,7 @@
       "forms": [
         {
           "name": "GoldenAbra",
-          "rank": 1332,
+          "rank": 1352,
           "male": 285,
           "female": 90,
           "genderless": 0,
@@ -5437,7 +5581,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRotom",
-      "rank": 1514,
+      "rank": 1534,
       "male": 0,
       "female": 0,
       "genderless": 588,
@@ -5446,7 +5590,7 @@
       "forms": [
         {
           "name": "GoldenRotom",
-          "rank": 1514,
+          "rank": 1534,
           "male": 0,
           "female": 0,
           "genderless": 588,
@@ -5460,7 +5604,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBagon",
-      "rank": 1499,
+      "rank": 1519,
       "male": 302,
       "female": 240,
       "genderless": 0,
@@ -5469,7 +5613,7 @@
       "forms": [
         {
           "name": "GoldenBagon",
-          "rank": 1499,
+          "rank": 1519,
           "male": 302,
           "female": 240,
           "genderless": 0,
@@ -5483,21 +5627,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCacnea",
-      "rank": 1962,
-      "male": 1051,
-      "female": 857,
+      "rank": 1982,
+      "male": 1055,
+      "female": 859,
       "genderless": 0,
-      "ungendered": 73,
-      "total": 1981,
+      "ungendered": 74,
+      "total": 1988,
       "forms": [
         {
           "name": "GoldenCacnea",
-          "rank": 1962,
-          "male": 1051,
-          "female": 857,
+          "rank": 1982,
+          "male": 1055,
+          "female": 859,
           "genderless": 0,
-          "ungendered": 73,
-          "total": 1981
+          "ungendered": 74,
+          "total": 1988
         }
       ]
     },
@@ -5529,7 +5673,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMagnemite",
-      "rank": 1643,
+      "rank": 1663,
       "male": 0,
       "female": 0,
       "genderless": 771,
@@ -5538,7 +5682,7 @@
       "forms": [
         {
           "name": "GoldenMagnemite",
-          "rank": 1643,
+          "rank": 1663,
           "male": 0,
           "female": 0,
           "genderless": 771,
@@ -5552,7 +5696,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTimburr",
-      "rank": 898,
+      "rank": 912,
       "male": 42,
       "female": 51,
       "genderless": 0,
@@ -5561,7 +5705,7 @@
       "forms": [
         {
           "name": "GoldenTimburr",
-          "rank": 898,
+          "rank": 912,
           "male": 42,
           "female": 51,
           "genderless": 0,
@@ -5575,7 +5719,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSnivy",
-      "rank": 251,
+      "rank": 264,
       "male": 3,
       "female": 2,
       "genderless": 0,
@@ -5584,7 +5728,7 @@
       "forms": [
         {
           "name": "GoldenSnivy",
-          "rank": 251,
+          "rank": 264,
           "male": 3,
           "female": 2,
           "genderless": 0,
@@ -5598,7 +5742,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTepig",
-      "rank": 341,
+      "rank": 355,
       "male": 5,
       "female": 2,
       "genderless": 0,
@@ -5607,7 +5751,7 @@
       "forms": [
         {
           "name": "GoldenTepig",
-          "rank": 341,
+          "rank": 355,
           "male": 5,
           "female": 2,
           "genderless": 0,
@@ -5621,7 +5765,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenOshawott",
-      "rank": 220,
+      "rank": 232,
       "male": 1,
       "female": 3,
       "genderless": 0,
@@ -5630,7 +5774,7 @@
       "forms": [
         {
           "name": "GoldenOshawott",
-          "rank": 220,
+          "rank": 232,
           "male": 1,
           "female": 3,
           "genderless": 0,
@@ -5644,7 +5788,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTyrogue",
-      "rank": 1694,
+      "rank": 1716,
       "male": 904,
       "female": 0,
       "genderless": 1,
@@ -5653,7 +5797,7 @@
       "forms": [
         {
           "name": "GoldenTyrogue",
-          "rank": 1694,
+          "rank": 1716,
           "male": 904,
           "female": 0,
           "genderless": 1,
@@ -5667,7 +5811,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRoggenrola",
-      "rank": 1635,
+      "rank": 1656,
       "male": 411,
       "female": 392,
       "genderless": 0,
@@ -5676,7 +5820,7 @@
       "forms": [
         {
           "name": "GoldenRoggenrola",
-          "rank": 1635,
+          "rank": 1656,
           "male": 411,
           "female": 392,
           "genderless": 0,
@@ -5726,7 +5870,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGenesect",
-      "rank": 996,
+      "rank": 1010,
       "male": 0,
       "female": 0,
       "genderless": 143,
@@ -5735,7 +5879,7 @@
       "forms": [
         {
           "name": "GoldenGenesect",
-          "rank": 996,
+          "rank": 1010,
           "male": 0,
           "female": 0,
           "genderless": 143,
@@ -5749,7 +5893,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMagikarp",
-      "rank": 1456,
+      "rank": 1476,
       "male": 262,
       "female": 221,
       "genderless": 1,
@@ -5758,7 +5902,7 @@
       "forms": [
         {
           "name": "GoldenMagikarp",
-          "rank": 1456,
+          "rank": 1476,
           "male": 262,
           "female": 221,
           "genderless": 1,
@@ -5772,7 +5916,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGible",
-      "rank": 1325,
+      "rank": 1345,
       "male": 208,
       "female": 180,
       "genderless": 0,
@@ -5781,7 +5925,7 @@
       "forms": [
         {
           "name": "GoldenGible",
-          "rank": 1325,
+          "rank": 1345,
           "male": 208,
           "female": 180,
           "genderless": 0,
@@ -5808,7 +5952,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenKrabby",
-      "rank": 1689,
+      "rank": 1709,
       "male": 448,
       "female": 435,
       "genderless": 0,
@@ -5817,7 +5961,7 @@
       "forms": [
         {
           "name": "GoldenKrabby",
-          "rank": 1689,
+          "rank": 1709,
           "male": 448,
           "female": 435,
           "genderless": 0,
@@ -5831,21 +5975,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenYanma",
-      "rank": 1685,
-      "male": 470,
+      "rank": 1705,
+      "male": 472,
       "female": 383,
       "genderless": 1,
       "ungendered": 73,
-      "total": 927,
+      "total": 929,
       "forms": [
         {
           "name": "GoldenYanma",
-          "rank": 1685,
-          "male": 470,
+          "rank": 1705,
+          "male": 472,
           "female": 383,
           "genderless": 1,
           "ungendered": 73,
-          "total": 927
+          "total": 929
         }
       ]
     },
@@ -5854,7 +5998,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHeatmor",
-      "rank": 251,
+      "rank": 264,
       "male": 2,
       "female": 3,
       "genderless": 0,
@@ -5863,7 +6007,7 @@
       "forms": [
         {
           "name": "GoldenHeatmor",
-          "rank": 251,
+          "rank": 264,
           "male": 2,
           "female": 3,
           "genderless": 0,
@@ -5877,7 +6021,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLarvesta",
-      "rank": 478,
+      "rank": 492,
       "male": 7,
       "female": 5,
       "genderless": 0,
@@ -5886,7 +6030,7 @@
       "forms": [
         {
           "name": "GoldenLarvesta",
-          "rank": 478,
+          "rank": 492,
           "male": 7,
           "female": 5,
           "genderless": 0,
@@ -5900,7 +6044,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMantyke",
-      "rank": 579,
+      "rank": 593,
       "male": 9,
       "female": 8,
       "genderless": 0,
@@ -5909,7 +6053,7 @@
       "forms": [
         {
           "name": "GoldenMantyke",
-          "rank": 579,
+          "rank": 593,
           "male": 9,
           "female": 8,
           "genderless": 0,
@@ -5923,7 +6067,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMantine",
-      "rank": 1110,
+      "rank": 1129,
       "male": 109,
       "female": 86,
       "genderless": 1,
@@ -5932,7 +6076,7 @@
       "forms": [
         {
           "name": "GoldenMantine",
-          "rank": 1110,
+          "rank": 1129,
           "male": 109,
           "female": 86,
           "genderless": 1,
@@ -5946,21 +6090,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBulbasaur",
-      "rank": 1477,
-      "male": 361,
+      "rank": 1497,
+      "male": 362,
       "female": 112,
       "genderless": 2,
       "ungendered": 70,
-      "total": 545,
+      "total": 546,
       "forms": [
         {
           "name": "GoldenBulbasaur",
-          "rank": 1477,
-          "male": 361,
+          "rank": 1497,
+          "male": 362,
           "female": 112,
           "genderless": 2,
           "ungendered": 70,
-          "total": 545
+          "total": 546
         }
       ]
     },
@@ -5992,21 +6136,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCubone",
-      "rank": 1603,
-      "male": 361,
-      "female": 327,
+      "rank": 1623,
+      "male": 362,
+      "female": 328,
       "genderless": 0,
       "ungendered": 53,
-      "total": 741,
+      "total": 743,
       "forms": [
         {
           "name": "GoldenCubone",
-          "rank": 1603,
-          "male": 361,
-          "female": 327,
+          "rank": 1623,
+          "male": 362,
+          "female": 328,
           "genderless": 0,
           "ungendered": 53,
-          "total": 741
+          "total": 743
         }
       ]
     },
@@ -6015,7 +6159,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLitwick",
-      "rank": 1281,
+      "rank": 1299,
       "male": 169,
       "female": 185,
       "genderless": 0,
@@ -6024,7 +6168,7 @@
       "forms": [
         {
           "name": "GoldenLitwick",
-          "rank": 1281,
+          "rank": 1299,
           "male": 169,
           "female": 185,
           "genderless": 0,
@@ -6038,7 +6182,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMewtwo",
-      "rank": 1313,
+      "rank": 1333,
       "male": 0,
       "female": 0,
       "genderless": 347,
@@ -6047,7 +6191,7 @@
       "forms": [
         {
           "name": "GoldenMewtwo",
-          "rank": 1313,
+          "rank": 1333,
           "male": 0,
           "female": 0,
           "genderless": 347,
@@ -6107,7 +6251,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPanpour",
-      "rank": 88,
+      "rank": 94,
       "male": 1,
       "female": 1,
       "genderless": 0,
@@ -6116,7 +6260,7 @@
       "forms": [
         {
           "name": "GoldenPanpour",
-          "rank": 88,
+          "rank": 94,
           "male": 1,
           "female": 1,
           "genderless": 0,
@@ -6153,7 +6297,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSquirtle",
-      "rank": 1220,
+      "rank": 1240,
       "male": 177,
       "female": 85,
       "genderless": 0,
@@ -6162,7 +6306,7 @@
       "forms": [
         {
           "name": "GoldenSquirtle",
-          "rank": 1220,
+          "rank": 1240,
           "male": 177,
           "female": 85,
           "genderless": 0,
@@ -6176,7 +6320,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSandile",
-      "rank": 1039,
+      "rank": 1054,
       "male": 85,
       "female": 83,
       "genderless": 0,
@@ -6185,7 +6329,7 @@
       "forms": [
         {
           "name": "GoldenSandile",
-          "rank": 1039,
+          "rank": 1054,
           "male": 85,
           "female": 83,
           "genderless": 0,
@@ -6199,7 +6343,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAxew",
-      "rank": 1117,
+      "rank": 1136,
       "male": 130,
       "female": 110,
       "genderless": 0,
@@ -6208,7 +6352,7 @@
       "forms": [
         {
           "name": "GoldenAxew",
-          "rank": 1117,
+          "rank": 1136,
           "male": 130,
           "female": 110,
           "genderless": 0,
@@ -6222,7 +6366,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenWailmer",
-      "rank": 1251,
+      "rank": 1271,
       "male": 155,
       "female": 150,
       "genderless": 0,
@@ -6231,7 +6375,7 @@
       "forms": [
         {
           "name": "GoldenWailmer",
-          "rank": 1251,
+          "rank": 1271,
           "male": 155,
           "female": 150,
           "genderless": 0,
@@ -6245,7 +6389,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenJirachi",
-      "rank": 1085,
+      "rank": 1103,
       "male": 0,
       "female": 0,
       "genderless": 202,
@@ -6254,7 +6398,7 @@
       "forms": [
         {
           "name": "GoldenJirachi",
-          "rank": 1085,
+          "rank": 1103,
           "male": 0,
           "female": 0,
           "genderless": 202,
@@ -6268,7 +6412,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenElectrike",
-      "rank": 948,
+      "rank": 962,
       "male": 61,
       "female": 54,
       "genderless": 0,
@@ -6277,7 +6421,7 @@
       "forms": [
         {
           "name": "GoldenElectrike",
-          "rank": 948,
+          "rank": 962,
           "male": 61,
           "female": 54,
           "genderless": 0,
@@ -6291,7 +6435,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSwinub",
-      "rank": 1274,
+      "rank": 1294,
       "male": 156,
       "female": 153,
       "genderless": 0,
@@ -6300,7 +6444,7 @@
       "forms": [
         {
           "name": "GoldenSwinub",
-          "rank": 1274,
+          "rank": 1294,
           "male": 156,
           "female": 153,
           "genderless": 0,
@@ -6314,7 +6458,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenShinx",
-      "rank": 1481,
+      "rank": 1502,
       "male": 287,
       "female": 262,
       "genderless": 0,
@@ -6323,7 +6467,7 @@
       "forms": [
         {
           "name": "GoldenShinx",
-          "rank": 1481,
+          "rank": 1502,
           "male": 287,
           "female": 262,
           "genderless": 0,
@@ -6337,7 +6481,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTauros",
-      "rank": 1541,
+      "rank": 1561,
       "male": 521,
       "female": 85,
       "genderless": 0,
@@ -6346,7 +6490,7 @@
       "forms": [
         {
           "name": "GoldenTauros",
-          "rank": 1541,
+          "rank": 1561,
           "male": 521,
           "female": 85,
           "genderless": 0,
@@ -6360,7 +6504,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenEevee",
-      "rank": 1041,
+      "rank": 1057,
       "male": 73,
       "female": 38,
       "genderless": 1,
@@ -6369,7 +6513,7 @@
       "forms": [
         {
           "name": "GoldenEevee",
-          "rank": 1041,
+          "rank": 1057,
           "male": 73,
           "female": 38,
           "genderless": 1,
@@ -6383,7 +6527,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGrowlithe",
-      "rank": 1167,
+      "rank": 1185,
       "male": 154,
       "female": 85,
       "genderless": 0,
@@ -6392,7 +6536,7 @@
       "forms": [
         {
           "name": "GoldenGrowlithe",
-          "rank": 1167,
+          "rank": 1185,
           "male": 154,
           "female": 85,
           "genderless": 0,
@@ -6406,7 +6550,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLitleo",
-      "rank": 563,
+      "rank": 576,
       "male": 8,
       "female": 3,
       "genderless": 0,
@@ -6415,7 +6559,7 @@
       "forms": [
         {
           "name": "GoldenLitleo",
-          "rank": 563,
+          "rank": 576,
           "male": 8,
           "female": 3,
           "genderless": 0,
@@ -6429,7 +6573,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenChespin",
-      "rank": 1105,
+      "rank": 1124,
       "male": 191,
       "female": 33,
       "genderless": 0,
@@ -6438,7 +6582,7 @@
       "forms": [
         {
           "name": "GoldenChespin",
-          "rank": 1105,
+          "rank": 1124,
           "male": 191,
           "female": 33,
           "genderless": 0,
@@ -6452,7 +6596,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFennekin",
-      "rank": 1211,
+      "rank": 1231,
       "male": 267,
       "female": 44,
       "genderless": 0,
@@ -6461,7 +6605,7 @@
       "forms": [
         {
           "name": "GoldenFennekin",
-          "rank": 1211,
+          "rank": 1231,
           "male": 267,
           "female": 44,
           "genderless": 0,
@@ -6475,7 +6619,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFroakie",
-      "rank": 1048,
+      "rank": 1063,
       "male": 141,
       "female": 35,
       "genderless": 0,
@@ -6484,7 +6628,7 @@
       "forms": [
         {
           "name": "GoldenFroakie",
-          "rank": 1048,
+          "rank": 1063,
           "male": 141,
           "female": 35,
           "genderless": 0,
@@ -6498,7 +6642,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPancham",
-      "rank": 1358,
+      "rank": 1376,
       "male": 215,
       "female": 200,
       "genderless": 0,
@@ -6507,7 +6651,7 @@
       "forms": [
         {
           "name": "GoldenPancham",
-          "rank": 1358,
+          "rank": 1376,
           "male": 215,
           "female": 200,
           "genderless": 0,
@@ -6521,7 +6665,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFletchling",
-      "rank": 1043,
+      "rank": 1059,
       "male": 85,
       "female": 87,
       "genderless": 0,
@@ -6530,7 +6674,7 @@
       "forms": [
         {
           "name": "GoldenFletchling",
-          "rank": 1043,
+          "rank": 1059,
           "male": 85,
           "female": 87,
           "genderless": 0,
@@ -6544,7 +6688,7 @@
       "found": true,
       "matched_mode": "forms_aggregate",
       "matched_name": "GoldenZygarde (50%)",
-      "rank": 88,
+      "rank": 94,
       "male": 0,
       "female": 0,
       "genderless": 16,
@@ -6553,7 +6697,7 @@
       "forms": [
         {
           "name": "GoldenZygarde (50%)",
-          "rank": 88,
+          "rank": 94,
           "male": 0,
           "female": 0,
           "genderless": 2,
@@ -6562,7 +6706,7 @@
         },
         {
           "name": "GoldenZygarde (10%)",
-          "rank": 341,
+          "rank": 355,
           "male": 0,
           "female": 0,
           "genderless": 7,
@@ -6571,7 +6715,7 @@
         },
         {
           "name": "GoldenZygarde (Complete)",
-          "rank": 341,
+          "rank": 355,
           "male": 0,
           "female": 0,
           "genderless": 7,
@@ -6585,7 +6729,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenXerneas",
-      "rank": 789,
+      "rank": 802,
       "male": 0,
       "female": 0,
       "genderless": 48,
@@ -6594,7 +6738,7 @@
       "forms": [
         {
           "name": "GoldenXerneas",
-          "rank": 789,
+          "rank": 802,
           "male": 0,
           "female": 0,
           "genderless": 48,
@@ -6608,7 +6752,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenYveltal",
-      "rank": 827,
+      "rank": 841,
       "male": 0,
       "female": 0,
       "genderless": 58,
@@ -6617,7 +6761,7 @@
       "forms": [
         {
           "name": "GoldenYveltal",
-          "rank": 827,
+          "rank": 841,
           "male": 0,
           "female": 0,
           "genderless": 58,
@@ -6631,7 +6775,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBunnelby",
-      "rank": 165,
+      "rank": 172,
       "male": 2,
       "female": 1,
       "genderless": 0,
@@ -6640,7 +6784,7 @@
       "forms": [
         {
           "name": "GoldenBunnelby",
-          "rank": 165,
+          "rank": 172,
           "male": 2,
           "female": 1,
           "genderless": 0,
@@ -6654,18 +6798,18 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenScatterbug",
-      "rank": 1180,
-      "male": 149,
-      "female": 139,
+      "rank": 1198,
+      "male": 148,
+      "female": 140,
       "genderless": 0,
       "ungendered": 0,
       "total": 288,
       "forms": [
         {
           "name": "GoldenScatterbug",
-          "rank": 1180,
-          "male": 149,
-          "female": 139,
+          "rank": 1198,
+          "male": 148,
+          "female": 140,
           "genderless": 0,
           "ungendered": 0,
           "total": 288
@@ -6677,7 +6821,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBlitzle",
-      "rank": 971,
+      "rank": 985,
       "male": 60,
       "female": 70,
       "genderless": 0,
@@ -6686,7 +6830,7 @@
       "forms": [
         {
           "name": "GoldenBlitzle",
-          "rank": 971,
+          "rank": 985,
           "male": 60,
           "female": 70,
           "genderless": 0,
@@ -6700,7 +6844,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenFeebas",
-      "rank": 849,
+      "rank": 863,
       "male": 30,
       "female": 30,
       "genderless": 0,
@@ -6709,7 +6853,7 @@
       "forms": [
         {
           "name": "GoldenFeebas",
-          "rank": 849,
+          "rank": 863,
           "male": 30,
           "female": 30,
           "genderless": 0,
@@ -6723,7 +6867,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTyrunt",
-      "rank": 1237,
+      "rank": 1257,
       "male": 208,
       "female": 120,
       "genderless": 0,
@@ -6732,7 +6876,7 @@
       "forms": [
         {
           "name": "GoldenTyrunt",
-          "rank": 1237,
+          "rank": 1257,
           "male": 208,
           "female": 120,
           "genderless": 0,
@@ -6746,7 +6890,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPichu",
-      "rank": 1404,
+      "rank": 1423,
       "male": 195,
       "female": 185,
       "genderless": 1,
@@ -6755,7 +6899,7 @@
       "forms": [
         {
           "name": "GoldenPichu",
-          "rank": 1404,
+          "rank": 1423,
           "male": 195,
           "female": 185,
           "genderless": 1,
@@ -6769,7 +6913,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenOmanyte",
-      "rank": 1494,
+      "rank": 1515,
       "male": 480,
       "female": 83,
       "genderless": 0,
@@ -6778,7 +6922,7 @@
       "forms": [
         {
           "name": "GoldenOmanyte",
-          "rank": 1494,
+          "rank": 1515,
           "male": 480,
           "female": 83,
           "genderless": 0,
@@ -6792,7 +6936,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenZorua",
-      "rank": 1058,
+      "rank": 1075,
       "male": 108,
       "female": 78,
       "genderless": 0,
@@ -6801,7 +6945,7 @@
       "forms": [
         {
           "name": "GoldenZorua",
-          "rank": 1058,
+          "rank": 1075,
           "male": 108,
           "female": 78,
           "genderless": 0,
@@ -6815,7 +6959,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenChansey",
-      "rank": 1036,
+      "rank": 1051,
       "male": 0,
       "female": 165,
       "genderless": 1,
@@ -6824,7 +6968,7 @@
       "forms": [
         {
           "name": "GoldenChansey",
-          "rank": 1036,
+          "rank": 1051,
           "male": 0,
           "female": 165,
           "genderless": 1,
@@ -6838,7 +6982,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHappiny",
-      "rank": 529,
+      "rank": 544,
       "male": 0,
       "female": 15,
       "genderless": 0,
@@ -6847,7 +6991,7 @@
       "forms": [
         {
           "name": "GoldenHappiny",
-          "rank": 529,
+          "rank": 544,
           "male": 0,
           "female": 15,
           "genderless": 0,
@@ -6861,21 +7005,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMimikyu",
-      "rank": 292,
+      "rank": 232,
       "male": 2,
-      "female": 4,
+      "female": 2,
       "genderless": 0,
       "ungendered": 0,
-      "total": 6,
+      "total": 4,
       "forms": [
         {
           "name": "GoldenMimikyu",
-          "rank": 292,
+          "rank": 232,
           "male": 2,
-          "female": 4,
+          "female": 2,
           "genderless": 0,
           "ungendered": 0,
-          "total": 6
+          "total": 4
         }
       ]
     },
@@ -6884,7 +7028,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenVolcanion",
-      "rank": 992,
+      "rank": 1006,
       "male": 0,
       "female": 0,
       "genderless": 142,
@@ -6893,7 +7037,7 @@
       "forms": [
         {
           "name": "GoldenVolcanion",
-          "rank": 992,
+          "rank": 1006,
           "male": 0,
           "female": 0,
           "genderless": 142,
@@ -6907,7 +7051,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTorchic",
-      "rank": 1295,
+      "rank": 1315,
       "male": 216,
       "female": 134,
       "genderless": 0,
@@ -6916,7 +7060,7 @@
       "forms": [
         {
           "name": "GoldenTorchic",
-          "rank": 1295,
+          "rank": 1315,
           "male": 216,
           "female": 134,
           "genderless": 0,
@@ -6930,21 +7074,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMachop",
-      "rank": 1223,
+      "rank": 1240,
       "male": 162,
-      "female": 117,
+      "female": 116,
       "genderless": 0,
       "ungendered": 41,
-      "total": 320,
+      "total": 319,
       "forms": [
         {
           "name": "GoldenMachop",
-          "rank": 1223,
+          "rank": 1240,
           "male": 162,
-          "female": 117,
+          "female": 116,
           "genderless": 0,
           "ungendered": 41,
-          "total": 320
+          "total": 319
         }
       ]
     },
@@ -6953,7 +7097,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenEkans",
-      "rank": 961,
+      "rank": 974,
       "male": 53,
       "female": 43,
       "genderless": 0,
@@ -6962,7 +7106,7 @@
       "forms": [
         {
           "name": "GoldenEkans",
-          "rank": 961,
+          "rank": 974,
           "male": 53,
           "female": 43,
           "genderless": 0,
@@ -6976,21 +7120,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHo-Oh",
-      "rank": 383,
+      "rank": 355,
       "male": 0,
       "female": 0,
-      "genderless": 8,
+      "genderless": 7,
       "ungendered": 0,
-      "total": 8,
+      "total": 7,
       "forms": [
         {
           "name": "GoldenHo-Oh",
-          "rank": 383,
+          "rank": 355,
           "male": 0,
           "female": 0,
-          "genderless": 8,
+          "genderless": 7,
           "ungendered": 0,
-          "total": 8
+          "total": 7
         }
       ]
     },
@@ -6999,21 +7143,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTreecko",
-      "rank": 1068,
-      "male": 127,
+      "rank": 1088,
+      "male": 128,
       "female": 54,
       "genderless": 0,
       "ungendered": 14,
-      "total": 195,
+      "total": 196,
       "forms": [
         {
           "name": "GoldenTreecko",
-          "rank": 1068,
-          "male": 127,
+          "rank": 1088,
+          "male": 128,
           "female": 54,
           "genderless": 0,
           "ungendered": 14,
-          "total": 195
+          "total": 196
         }
       ]
     },
@@ -7022,7 +7166,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTrapinch",
-      "rank": 977,
+      "rank": 991,
       "male": 54,
       "female": 53,
       "genderless": 0,
@@ -7031,7 +7175,7 @@
       "forms": [
         {
           "name": "GoldenTrapinch",
-          "rank": 977,
+          "rank": 991,
           "male": 54,
           "female": 53,
           "genderless": 0,
@@ -7045,7 +7189,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPidgey",
-      "rank": 341,
+      "rank": 355,
       "male": 4,
       "female": 3,
       "genderless": 0,
@@ -7054,7 +7198,7 @@
       "forms": [
         {
           "name": "GoldenPidgey",
-          "rank": 341,
+          "rank": 355,
           "male": 4,
           "female": 3,
           "genderless": 0,
@@ -7068,7 +7212,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenArticuno",
-      "rank": 1336,
+      "rank": 1355,
       "male": 0,
       "female": 0,
       "genderless": 380,
@@ -7077,7 +7221,7 @@
       "forms": [
         {
           "name": "GoldenArticuno",
-          "rank": 1336,
+          "rank": 1355,
           "male": 0,
           "female": 0,
           "genderless": 380,
@@ -7091,7 +7235,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenZapdos",
-      "rank": 1143,
+      "rank": 1162,
       "male": 0,
       "female": 0,
       "genderless": 249,
@@ -7100,7 +7244,7 @@
       "forms": [
         {
           "name": "GoldenZapdos",
-          "rank": 1143,
+          "rank": 1162,
           "male": 0,
           "female": 0,
           "genderless": 249,
@@ -7114,7 +7258,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMoltres",
-      "rank": 1120,
+      "rank": 1139,
       "male": 0,
       "female": 0,
       "genderless": 232,
@@ -7123,7 +7267,7 @@
       "forms": [
         {
           "name": "GoldenMoltres",
-          "rank": 1120,
+          "rank": 1139,
           "male": 0,
           "female": 0,
           "genderless": 232,
@@ -7137,7 +7281,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTogepi",
-      "rank": 407,
+      "rank": 420,
       "male": 6,
       "female": 3,
       "genderless": 0,
@@ -7146,7 +7290,7 @@
       "forms": [
         {
           "name": "GoldenTogepi",
-          "rank": 407,
+          "rank": 420,
           "male": 6,
           "female": 3,
           "genderless": 0,
@@ -7160,7 +7304,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenExeggcute",
-      "rank": 407,
+      "rank": 420,
       "male": 5,
       "female": 4,
       "genderless": 0,
@@ -7169,7 +7313,7 @@
       "forms": [
         {
           "name": "GoldenExeggcute",
-          "rank": 407,
+          "rank": 420,
           "male": 5,
           "female": 4,
           "genderless": 0,
@@ -7183,7 +7327,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRockruff",
-      "rank": 1001,
+      "rank": 1013,
       "male": 85,
       "female": 61,
       "genderless": 0,
@@ -7192,7 +7336,7 @@
       "forms": [
         {
           "name": "GoldenRockruff",
-          "rank": 1001,
+          "rank": 1013,
           "male": 85,
           "female": 61,
           "genderless": 0,
@@ -7206,7 +7350,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMrMime",
-      "rank": 1022,
+      "rank": 1037,
       "male": 74,
       "female": 66,
       "genderless": 0,
@@ -7215,7 +7359,7 @@
       "forms": [
         {
           "name": "GoldenMrMime",
-          "rank": 1022,
+          "rank": 1037,
           "male": 74,
           "female": 66,
           "genderless": 0,
@@ -7229,7 +7373,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMime Jr.",
-      "rank": 609,
+      "rank": 623,
       "male": 8,
       "female": 7,
       "genderless": 0,
@@ -7238,7 +7382,7 @@
       "forms": [
         {
           "name": "GoldenMime Jr.",
-          "rank": 609,
+          "rank": 623,
           "male": 8,
           "female": 7,
           "genderless": 0,
@@ -7252,7 +7396,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHorsea",
-      "rank": 383,
+      "rank": 397,
       "male": 3,
       "female": 5,
       "genderless": 0,
@@ -7261,7 +7405,7 @@
       "forms": [
         {
           "name": "GoldenHorsea",
-          "rank": 383,
+          "rank": 397,
           "male": 3,
           "female": 5,
           "genderless": 0,
@@ -7275,21 +7419,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSandygast",
-      "rank": 2543,
-      "male": 3196,
+      "rank": 2563,
+      "male": 3198,
       "female": 2211,
       "genderless": 0,
       "ungendered": 0,
-      "total": 5407,
+      "total": 5409,
       "forms": [
         {
           "name": "GoldenSandygast",
-          "rank": 2543,
-          "male": 3196,
+          "rank": 2563,
+          "male": 3198,
           "female": 2211,
           "genderless": 0,
           "ungendered": 0,
-          "total": 5407
+          "total": 5409
         }
       ]
     },
@@ -7298,7 +7442,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDucklett",
-      "rank": 407,
+      "rank": 420,
       "male": 4,
       "female": 5,
       "genderless": 0,
@@ -7307,7 +7451,7 @@
       "forms": [
         {
           "name": "GoldenDucklett",
-          "rank": 407,
+          "rank": 420,
           "male": 4,
           "female": 5,
           "genderless": 0,
@@ -7321,7 +7465,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSandshrew",
-      "rank": 1208,
+      "rank": 1228,
       "male": 137,
       "female": 131,
       "genderless": 1,
@@ -7330,7 +7474,7 @@
       "forms": [
         {
           "name": "GoldenSandshrew",
-          "rank": 1208,
+          "rank": 1228,
           "male": 137,
           "female": 131,
           "genderless": 1,
@@ -7344,7 +7488,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSandshrew (Alola)",
-      "rank": 765,
+      "rank": 779,
       "male": 14,
       "female": 17,
       "genderless": 0,
@@ -7353,7 +7497,7 @@
       "forms": [
         {
           "name": "GoldenSandshrew (Alola)",
-          "rank": 765,
+          "rank": 779,
           "male": 14,
           "female": 17,
           "genderless": 0,
@@ -7367,7 +7511,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRayquaza",
-      "rank": 1518,
+      "rank": 1538,
       "male": 0,
       "female": 0,
       "genderless": 580,
@@ -7376,7 +7520,7 @@
       "forms": [
         {
           "name": "GoldenRayquaza",
-          "rank": 1518,
+          "rank": 1538,
           "male": 0,
           "female": 0,
           "genderless": 580,
@@ -7390,7 +7534,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTogedemaru",
-      "rank": 946,
+      "rank": 960,
       "male": 57,
       "female": 57,
       "genderless": 0,
@@ -7399,7 +7543,7 @@
       "forms": [
         {
           "name": "GoldenTogedemaru",
-          "rank": 946,
+          "rank": 960,
           "male": 57,
           "female": 57,
           "genderless": 0,
@@ -7413,21 +7557,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenKlefki",
-      "rank": 1486,
-      "male": 276,
+      "rank": 1507,
+      "male": 277,
       "female": 276,
       "genderless": 0,
       "ungendered": 0,
-      "total": 552,
+      "total": 553,
       "forms": [
         {
           "name": "GoldenKlefki",
-          "rank": 1486,
-          "male": 276,
+          "rank": 1507,
+          "male": 277,
           "female": 276,
           "genderless": 0,
           "ungendered": 0,
-          "total": 552
+          "total": 553
         }
       ]
     },
@@ -7436,21 +7580,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenRowlet",
-      "rank": 1368,
-      "male": 363,
-      "female": 67,
+      "rank": 1396,
+      "male": 367,
+      "female": 68,
       "genderless": 0,
       "ungendered": 0,
-      "total": 430,
+      "total": 435,
       "forms": [
         {
           "name": "GoldenRowlet",
-          "rank": 1368,
-          "male": 363,
-          "female": 67,
+          "rank": 1396,
+          "male": 367,
+          "female": 68,
           "genderless": 0,
           "ungendered": 0,
-          "total": 430
+          "total": 435
         }
       ]
     },
@@ -7459,7 +7603,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenLitten",
-      "rank": 1409,
+      "rank": 1428,
       "male": 410,
       "female": 58,
       "genderless": 0,
@@ -7468,7 +7612,7 @@
       "forms": [
         {
           "name": "GoldenLitten",
-          "rank": 1409,
+          "rank": 1428,
           "male": 410,
           "female": 58,
           "genderless": 0,
@@ -7482,7 +7626,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPopplio",
-      "rank": 1372,
+      "rank": 1390,
       "male": 386,
       "female": 45,
       "genderless": 0,
@@ -7491,7 +7635,7 @@
       "forms": [
         {
           "name": "GoldenPopplio",
-          "rank": 1372,
+          "rank": 1390,
           "male": 386,
           "female": 45,
           "genderless": 0,
@@ -7505,7 +7649,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenComfey",
-      "rank": 466,
+      "rank": 478,
       "male": 7,
       "female": 4,
       "genderless": 0,
@@ -7514,7 +7658,7 @@
       "forms": [
         {
           "name": "GoldenComfey",
-          "rank": 466,
+          "rank": 478,
           "male": 7,
           "female": 4,
           "genderless": 0,
@@ -7528,7 +7672,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenEspurr",
-      "rank": 1077,
+      "rank": 1095,
       "male": 98,
       "female": 102,
       "genderless": 0,
@@ -7537,7 +7681,7 @@
       "forms": [
         {
           "name": "GoldenEspurr",
-          "rank": 1077,
+          "rank": 1095,
           "male": 98,
           "female": 102,
           "genderless": 0,
@@ -7551,7 +7695,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMurkrow",
-      "rank": 1075,
+      "rank": 1093,
       "male": 74,
       "female": 81,
       "genderless": 0,
@@ -7560,7 +7704,7 @@
       "forms": [
         {
           "name": "GoldenMurkrow",
-          "rank": 1075,
+          "rank": 1093,
           "male": 74,
           "female": 81,
           "genderless": 0,
@@ -7574,7 +7718,7 @@
       "found": true,
       "matched_mode": "forms_aggregate",
       "matched_name": "GoldenHoopa (Unbound)",
-      "rank": 88,
+      "rank": 94,
       "male": 0,
       "female": 0,
       "genderless": 7,
@@ -7583,7 +7727,7 @@
       "forms": [
         {
           "name": "GoldenHoopa (Unbound)",
-          "rank": 88,
+          "rank": 94,
           "male": 0,
           "female": 0,
           "genderless": 2,
@@ -7592,7 +7736,7 @@
         },
         {
           "name": "GoldenHoopa (Confined)",
-          "rank": 251,
+          "rank": 264,
           "male": 0,
           "female": 0,
           "genderless": 5,
@@ -7606,7 +7750,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSkiddo",
-      "rank": 1144,
+      "rank": 1164,
       "male": 129,
       "female": 134,
       "genderless": 0,
@@ -7615,7 +7759,7 @@
       "forms": [
         {
           "name": "GoldenSkiddo",
-          "rank": 1144,
+          "rank": 1164,
           "male": 129,
           "female": 134,
           "genderless": 0,
@@ -7629,7 +7773,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTotodile",
-      "rank": 1445,
+      "rank": 1466,
       "male": 256,
       "female": 150,
       "genderless": 0,
@@ -7638,7 +7782,7 @@
       "forms": [
         {
           "name": "GoldenTotodile",
-          "rank": 1445,
+          "rank": 1466,
           "male": 256,
           "female": 150,
           "genderless": 0,
@@ -7652,7 +7796,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPlusle",
-      "rank": 1474,
+      "rank": 1494,
       "male": 269,
       "female": 272,
       "genderless": 0,
@@ -7661,7 +7805,7 @@
       "forms": [
         {
           "name": "GoldenPlusle",
-          "rank": 1474,
+          "rank": 1494,
           "male": 269,
           "female": 272,
           "genderless": 0,
@@ -7675,7 +7819,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMinun",
-      "rank": 1491,
+      "rank": 1509,
       "male": 283,
       "female": 277,
       "genderless": 0,
@@ -7684,7 +7828,7 @@
       "forms": [
         {
           "name": "GoldenMinun",
-          "rank": 1491,
+          "rank": 1509,
           "male": 283,
           "female": 277,
           "genderless": 0,
@@ -7698,7 +7842,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCherubi",
-      "rank": 658,
+      "rank": 672,
       "male": 13,
       "female": 12,
       "genderless": 0,
@@ -7707,7 +7851,7 @@
       "forms": [
         {
           "name": "GoldenCherubi",
-          "rank": 658,
+          "rank": 672,
           "male": 13,
           "female": 12,
           "genderless": 0,
@@ -7721,7 +7865,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenHonedge",
-      "rank": 918,
+      "rank": 932,
       "male": 55,
       "female": 49,
       "genderless": 0,
@@ -7730,7 +7874,7 @@
       "forms": [
         {
           "name": "GoldenHonedge",
-          "rank": 918,
+          "rank": 932,
           "male": 55,
           "female": 49,
           "genderless": 0,
@@ -7744,21 +7888,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDeino",
-      "rank": 1098,
-      "male": 112,
+      "rank": 1114,
+      "male": 111,
       "female": 103,
       "genderless": 0,
       "ungendered": 0,
-      "total": 215,
+      "total": 214,
       "forms": [
         {
           "name": "GoldenDeino",
-          "rank": 1098,
-          "male": 112,
+          "rank": 1114,
+          "male": 111,
           "female": 103,
           "genderless": 0,
           "ungendered": 0,
-          "total": 215
+          "total": 214
         }
       ]
     },
@@ -7767,7 +7911,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenZubat",
-      "rank": 782,
+      "rank": 795,
       "male": 22,
       "female": 24,
       "genderless": 0,
@@ -7776,7 +7920,7 @@
       "forms": [
         {
           "name": "GoldenZubat",
-          "rank": 782,
+          "rank": 795,
           "male": 22,
           "female": 24,
           "genderless": 0,
@@ -7790,7 +7934,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTurtwig",
-      "rank": 1117,
+      "rank": 1136,
       "male": 113,
       "female": 127,
       "genderless": 0,
@@ -7799,7 +7943,7 @@
       "forms": [
         {
           "name": "GoldenTurtwig",
-          "rank": 1117,
+          "rank": 1136,
           "male": 113,
           "female": 127,
           "genderless": 0,
@@ -7813,7 +7957,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenChimchar",
-      "rank": 1182,
+      "rank": 1201,
       "male": 148,
       "female": 141,
       "genderless": 0,
@@ -7822,7 +7966,7 @@
       "forms": [
         {
           "name": "GoldenChimchar",
-          "rank": 1182,
+          "rank": 1201,
           "male": 148,
           "female": 141,
           "genderless": 0,
@@ -7836,7 +7980,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPiplup",
-      "rank": 1158,
+      "rank": 1175,
       "male": 137,
       "female": 133,
       "genderless": 0,
@@ -7845,7 +7989,7 @@
       "forms": [
         {
           "name": "GoldenPiplup",
-          "rank": 1158,
+          "rank": 1175,
           "male": 137,
           "female": 133,
           "genderless": 0,
@@ -7859,7 +8003,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMunna",
-      "rank": 609,
+      "rank": 623,
       "male": 13,
       "female": 7,
       "genderless": 0,
@@ -7868,7 +8012,7 @@
       "forms": [
         {
           "name": "GoldenMunna",
-          "rank": 609,
+          "rank": 623,
           "male": 13,
           "female": 7,
           "genderless": 0,
@@ -7882,7 +8026,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenVulpix (Alola)",
-      "rank": 1230,
+      "rank": 1249,
       "male": 119,
       "female": 171,
       "genderless": 0,
@@ -7891,7 +8035,7 @@
       "forms": [
         {
           "name": "GoldenVulpix (Alola)",
-          "rank": 1230,
+          "rank": 1249,
           "male": 119,
           "female": 171,
           "genderless": 0,
@@ -7905,21 +8049,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTropius",
-      "rank": 1053,
-      "male": 76,
+      "rank": 1069,
+      "male": 75,
       "female": 86,
       "genderless": 0,
       "ungendered": 20,
-      "total": 182,
+      "total": 181,
       "forms": [
         {
           "name": "GoldenTropius",
-          "rank": 1053,
-          "male": 76,
+          "rank": 1069,
+          "male": 75,
           "female": 86,
           "genderless": 0,
           "ungendered": 20,
-          "total": 182
+          "total": 181
         }
       ]
     },
@@ -7928,7 +8072,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPumpkaboo (Small)",
-      "rank": 1272,
+      "rank": 1292,
       "male": 171,
       "female": 179,
       "genderless": 0,
@@ -7937,7 +8081,7 @@
       "forms": [
         {
           "name": "GoldenPumpkaboo (Small)",
-          "rank": 1272,
+          "rank": 1292,
           "male": 171,
           "female": 179,
           "genderless": 0,
@@ -7951,7 +8095,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPumpkaboo (Average)",
-      "rank": 1152,
+      "rank": 1172,
       "male": 138,
       "female": 128,
       "genderless": 0,
@@ -7960,7 +8104,7 @@
       "forms": [
         {
           "name": "GoldenPumpkaboo (Average)",
-          "rank": 1152,
+          "rank": 1172,
           "male": 138,
           "female": 128,
           "genderless": 0,
@@ -7974,7 +8118,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPumpkaboo (Large)",
-      "rank": 1084,
+      "rank": 1102,
       "male": 113,
       "female": 90,
       "genderless": 0,
@@ -7983,7 +8127,7 @@
       "forms": [
         {
           "name": "GoldenPumpkaboo (Large)",
-          "rank": 1084,
+          "rank": 1102,
           "male": 113,
           "female": 90,
           "genderless": 0,
@@ -7997,7 +8141,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPumpkaboo (Super)",
-      "rank": 1007,
+      "rank": 1021,
       "male": 81,
       "female": 70,
       "genderless": 0,
@@ -8006,7 +8150,7 @@
       "forms": [
         {
           "name": "GoldenPumpkaboo (Super)",
-          "rank": 1007,
+          "rank": 1021,
           "male": 81,
           "female": 70,
           "genderless": 0,
@@ -8020,7 +8164,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPawniard",
-      "rank": 1375,
+      "rank": 1394,
       "male": 224,
       "female": 209,
       "genderless": 0,
@@ -8029,7 +8173,7 @@
       "forms": [
         {
           "name": "GoldenPawniard",
-          "rank": 1375,
+          "rank": 1394,
           "male": 224,
           "female": 209,
           "genderless": 0,
@@ -8043,7 +8187,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenWeedle",
-      "rank": 1457,
+      "rank": 1477,
       "male": 220,
       "female": 214,
       "genderless": 0,
@@ -8052,7 +8196,7 @@
       "forms": [
         {
           "name": "GoldenWeedle",
-          "rank": 1457,
+          "rank": 1477,
           "male": 220,
           "female": 214,
           "genderless": 0,
@@ -8066,7 +8210,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCryogonal",
-      "rank": 1061,
+      "rank": 1078,
       "male": 0,
       "female": 0,
       "genderless": 189,
@@ -8075,7 +8219,7 @@
       "forms": [
         {
           "name": "GoldenCryogonal",
-          "rank": 1061,
+          "rank": 1078,
           "male": 0,
           "female": 0,
           "genderless": 189,
@@ -8116,7 +8260,7 @@
         },
         {
           "name": "GoldenDeerling (Spring)",
-          "rank": 88,
+          "rank": 94,
           "male": 1,
           "female": 1,
           "genderless": 0,
@@ -8125,7 +8269,7 @@
         },
         {
           "name": "GoldenDeerling (Autumn)",
-          "rank": 88,
+          "rank": 94,
           "male": 1,
           "female": 1,
           "genderless": 0,
@@ -8139,7 +8283,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDeoxys",
-      "rank": 292,
+      "rank": 307,
       "male": 0,
       "female": 0,
       "genderless": 6,
@@ -8148,7 +8292,7 @@
       "forms": [
         {
           "name": "GoldenDeoxys",
-          "rank": 292,
+          "rank": 307,
           "male": 0,
           "female": 0,
           "genderless": 6,
@@ -8162,7 +8306,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSpritzee",
-      "rank": 987,
+      "rank": 1001,
       "male": 64,
       "female": 73,
       "genderless": 0,
@@ -8171,7 +8315,7 @@
       "forms": [
         {
           "name": "GoldenSpritzee",
-          "rank": 987,
+          "rank": 1001,
           "male": 64,
           "female": 73,
           "genderless": 0,
@@ -8185,7 +8329,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSwirlix",
-      "rank": 1013,
+      "rank": 1029,
       "male": 75,
       "female": 81,
       "genderless": 0,
@@ -8194,7 +8338,7 @@
       "forms": [
         {
           "name": "GoldenSwirlix",
-          "rank": 1013,
+          "rank": 1029,
           "male": 75,
           "female": 81,
           "genderless": 0,
@@ -8208,7 +8352,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenCaterpie",
-      "rank": 984,
+      "rank": 998,
       "male": 53,
       "female": 43,
       "genderless": 0,
@@ -8217,7 +8361,7 @@
       "forms": [
         {
           "name": "GoldenCaterpie",
-          "rank": 984,
+          "rank": 998,
           "male": 53,
           "female": 43,
           "genderless": 0,
@@ -8231,7 +8375,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSneasel",
-      "rank": 1249,
+      "rank": 1269,
       "male": 145,
       "female": 100,
       "genderless": 0,
@@ -8240,7 +8384,7 @@
       "forms": [
         {
           "name": "GoldenSneasel",
-          "rank": 1249,
+          "rank": 1269,
           "male": 145,
           "female": 100,
           "genderless": 0,
@@ -8254,7 +8398,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSneasel (Hisui)",
-      "rank": 637,
+      "rank": 650,
       "male": 10,
       "female": 6,
       "genderless": 0,
@@ -8263,7 +8407,7 @@
       "forms": [
         {
           "name": "GoldenSneasel (Hisui)",
-          "rank": 637,
+          "rank": 650,
           "male": 10,
           "female": 6,
           "genderless": 0,
@@ -8277,7 +8421,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDhelmise",
-      "rank": 1093,
+      "rank": 1111,
       "male": 0,
       "female": 0,
       "genderless": 212,
@@ -8286,7 +8430,7 @@
       "forms": [
         {
           "name": "GoldenDhelmise",
-          "rank": 1093,
+          "rank": 1111,
           "male": 0,
           "female": 0,
           "genderless": 212,
@@ -8300,7 +8444,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPonyta",
-      "rank": 1207,
+      "rank": 1227,
       "male": 118,
       "female": 127,
       "genderless": 1,
@@ -8309,7 +8453,7 @@
       "forms": [
         {
           "name": "GoldenPonyta",
-          "rank": 1207,
+          "rank": 1227,
           "male": 118,
           "female": 127,
           "genderless": 1,
@@ -8323,7 +8467,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPonyta (Galar)",
-      "rank": 1287,
+      "rank": 1308,
       "male": 141,
       "female": 141,
       "genderless": 0,
@@ -8332,7 +8476,7 @@
       "forms": [
         {
           "name": "GoldenPonyta (Galar)",
-          "rank": 1287,
+          "rank": 1308,
           "male": 141,
           "female": 141,
           "genderless": 0,
@@ -8346,7 +8490,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenArchen",
-      "rank": 1300,
+      "rank": 1320,
       "male": 196,
       "female": 173,
       "genderless": 0,
@@ -8355,7 +8499,7 @@
       "forms": [
         {
           "name": "GoldenArchen",
-          "rank": 1300,
+          "rank": 1320,
           "male": 196,
           "female": 173,
           "genderless": 0,
@@ -8369,7 +8513,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenBidoof",
-      "rank": 907,
+      "rank": 921,
       "male": 48,
       "female": 49,
       "genderless": 0,
@@ -8378,7 +8522,7 @@
       "forms": [
         {
           "name": "GoldenBidoof",
-          "rank": 907,
+          "rank": 921,
           "male": 48,
           "female": 49,
           "genderless": 0,
@@ -8392,7 +8536,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenDiancie",
-      "rank": 1259,
+      "rank": 1278,
       "male": 0,
       "female": 0,
       "genderless": 340,
@@ -8401,7 +8545,7 @@
       "forms": [
         {
           "name": "GoldenDiancie",
-          "rank": 1259,
+          "rank": 1278,
           "male": 0,
           "female": 0,
           "genderless": 340,
@@ -8415,7 +8559,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTeddiursa",
-      "rank": 1187,
+      "rank": 1207,
       "male": 96,
       "female": 91,
       "genderless": 0,
@@ -8424,7 +8568,7 @@
       "forms": [
         {
           "name": "GoldenTeddiursa",
-          "rank": 1187,
+          "rank": 1207,
           "male": 96,
           "female": 91,
           "genderless": 0,
@@ -8438,7 +8582,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAerodactyl",
-      "rank": 1117,
+      "rank": 1136,
       "male": 114,
       "female": 48,
       "genderless": 0,
@@ -8447,7 +8591,7 @@
       "forms": [
         {
           "name": "GoldenAerodactyl",
-          "rank": 1117,
+          "rank": 1136,
           "male": 114,
           "female": 48,
           "genderless": 0,
@@ -8461,7 +8605,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSinistea",
-      "rank": 292,
+      "rank": 307,
       "male": 0,
       "female": 0,
       "genderless": 6,
@@ -8470,7 +8614,7 @@
       "forms": [
         {
           "name": "GoldenSinistea",
-          "rank": 292,
+          "rank": 307,
           "male": 0,
           "female": 0,
           "genderless": 6,
@@ -8484,7 +8628,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenZorua (Hisui)",
-      "rank": 935,
+      "rank": 949,
       "male": 95,
       "female": 15,
       "genderless": 0,
@@ -8493,7 +8637,7 @@
       "forms": [
         {
           "name": "GoldenZorua (Hisui)",
-          "rank": 935,
+          "rank": 949,
           "male": 95,
           "female": 15,
           "genderless": 0,
@@ -8507,7 +8651,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenKangaskhan",
-      "rank": 1579,
+      "rank": 1597,
       "male": 0,
       "female": 570,
       "genderless": 110,
@@ -8516,7 +8660,7 @@
       "forms": [
         {
           "name": "GoldenKangaskhan",
-          "rank": 1579,
+          "rank": 1597,
           "male": 0,
           "female": 570,
           "genderless": 110,
@@ -8530,7 +8674,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenStantler",
-      "rank": 1483,
+      "rank": 1504,
       "male": 209,
       "female": 212,
       "genderless": 0,
@@ -8539,7 +8683,7 @@
       "forms": [
         {
           "name": "GoldenStantler",
-          "rank": 1483,
+          "rank": 1504,
           "male": 209,
           "female": 212,
           "genderless": 0,
@@ -8553,7 +8697,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenMeowth (Alola)",
-      "rank": 918,
+      "rank": 932,
       "male": 51,
       "female": 53,
       "genderless": 0,
@@ -8562,7 +8706,7 @@
       "forms": [
         {
           "name": "GoldenMeowth (Alola)",
-          "rank": 918,
+          "rank": 932,
           "male": 51,
           "female": 53,
           "genderless": 0,
@@ -8576,7 +8720,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenPhione",
-      "rank": 579,
+      "rank": 593,
       "male": 0,
       "female": 0,
       "genderless": 18,
@@ -8585,7 +8729,7 @@
       "forms": [
         {
           "name": "GoldenPhione",
-          "rank": 579,
+          "rank": 593,
           "male": 0,
           "female": 0,
           "genderless": 18,
@@ -8599,7 +8743,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenAudino",
-      "rank": 1379,
+      "rank": 1398,
       "male": 220,
       "female": 216,
       "genderless": 0,
@@ -8608,7 +8752,7 @@
       "forms": [
         {
           "name": "GoldenAudino",
-          "rank": 1379,
+          "rank": 1398,
           "male": 220,
           "female": 216,
           "genderless": 0,
@@ -8622,7 +8766,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGossifleur",
-      "rank": 1032,
+      "rank": 1048,
       "male": 76,
       "female": 88,
       "genderless": 0,
@@ -8631,7 +8775,7 @@
       "forms": [
         {
           "name": "GoldenGossifleur",
-          "rank": 1032,
+          "rank": 1048,
           "male": 76,
           "female": 88,
           "genderless": 0,
@@ -8645,7 +8789,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSkwovet",
-      "rank": 752,
+      "rank": 767,
       "male": 16,
       "female": 24,
       "genderless": 0,
@@ -8654,7 +8798,7 @@
       "forms": [
         {
           "name": "GoldenSkwovet",
-          "rank": 752,
+          "rank": 767,
           "male": 16,
           "female": 24,
           "genderless": 0,
@@ -8668,7 +8812,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGrookey",
-      "rank": 1564,
+      "rank": 1585,
       "male": 575,
       "female": 90,
       "genderless": 0,
@@ -8677,7 +8821,7 @@
       "forms": [
         {
           "name": "GoldenGrookey",
-          "rank": 1564,
+          "rank": 1585,
           "male": 575,
           "female": 90,
           "genderless": 0,
@@ -8691,7 +8835,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenScorbunny",
-      "rank": 1202,
+      "rank": 1222,
       "male": 193,
       "female": 111,
       "genderless": 0,
@@ -8700,7 +8844,7 @@
       "forms": [
         {
           "name": "GoldenScorbunny",
-          "rank": 1202,
+          "rank": 1222,
           "male": 193,
           "female": 111,
           "genderless": 0,
@@ -8714,7 +8858,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenSobble",
-      "rank": 1087,
+      "rank": 1105,
       "male": 123,
       "female": 83,
       "genderless": 0,
@@ -8723,7 +8867,7 @@
       "forms": [
         {
           "name": "GoldenSobble",
-          "rank": 1087,
+          "rank": 1105,
           "male": 123,
           "female": 83,
           "genderless": 0,
@@ -8737,21 +8881,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenNickit",
-      "rank": 665,
+      "rank": 696,
       "male": 13,
-      "female": 14,
+      "female": 16,
       "genderless": 0,
       "ungendered": 0,
-      "total": 27,
+      "total": 29,
       "forms": [
         {
           "name": "GoldenNickit",
-          "rank": 665,
+          "rank": 696,
           "male": 13,
-          "female": 14,
+          "female": 16,
           "genderless": 0,
           "ungendered": 0,
-          "total": 27
+          "total": 29
         }
       ]
     },
@@ -8760,7 +8904,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTapu Fini",
-      "rank": 165,
+      "rank": 172,
       "male": 0,
       "female": 0,
       "genderless": 3,
@@ -8769,7 +8913,7 @@
       "forms": [
         {
           "name": "GoldenTapu Fini",
-          "rank": 165,
+          "rank": 172,
           "male": 0,
           "female": 0,
           "genderless": 3,
@@ -8783,7 +8927,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTapu Bulu",
-      "rank": 165,
+      "rank": 172,
       "male": 0,
       "female": 0,
       "genderless": 3,
@@ -8792,7 +8936,7 @@
       "forms": [
         {
           "name": "GoldenTapu Bulu",
-          "rank": 165,
+          "rank": 172,
           "male": 0,
           "female": 0,
           "genderless": 3,
@@ -8806,7 +8950,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTapu Koko",
-      "rank": 165,
+      "rank": 172,
       "male": 0,
       "female": 0,
       "genderless": 3,
@@ -8815,7 +8959,7 @@
       "forms": [
         {
           "name": "GoldenTapu Koko",
-          "rank": 165,
+          "rank": 172,
           "male": 0,
           "female": 0,
           "genderless": 3,
@@ -8829,21 +8973,21 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenTapu Lele",
-      "rank": 88,
+      "rank": 172,
       "male": 0,
       "female": 0,
-      "genderless": 2,
+      "genderless": 3,
       "ungendered": 0,
-      "total": 2,
+      "total": 3,
       "forms": [
         {
           "name": "GoldenTapu Lele",
-          "rank": 88,
+          "rank": 172,
           "male": 0,
           "female": 0,
-          "genderless": 2,
+          "genderless": 3,
           "ungendered": 0,
-          "total": 2
+          "total": 3
         }
       ]
     },
@@ -8852,7 +8996,7 @@
       "found": true,
       "matched_mode": "exact",
       "matched_name": "GoldenGligar",
-      "rank": 1219,
+      "rank": 1239,
       "male": 134,
       "female": 131,
       "genderless": 0,
@@ -8861,7 +9005,7 @@
       "forms": [
         {
           "name": "GoldenGligar",
-          "rank": 1219,
+          "rank": 1239,
           "male": 134,
           "female": 131,
           "genderless": 0,
