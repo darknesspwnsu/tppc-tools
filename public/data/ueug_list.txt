@@ -58,7 +58,6 @@ Castform (Sunny)
 Celebi
 Celesteela
 Chewtle
-Chikorita
 Chinchou
 Chingling
 Clamperl
@@ -79,7 +78,6 @@ Croagunk
 Cubchoo
 Cufant
 Cutiefly
-Cyndaquil
 Darkrai
 Darumaka
 Darumaka (Galar)
@@ -165,7 +163,6 @@ Lillipup
 Lunatone
 Luvdisc
 Magby
-Magearna
 Makuhita
 Manaphy
 Mankey
@@ -349,6 +346,5 @@ Zangoose
 Zapdos (Galar)
 Zarude
 Zekrom
-Zeraora
 Zigzagoon
 Zigzagoon (Galar)

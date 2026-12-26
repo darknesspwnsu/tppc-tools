@@ -1144,5 +1144,41 @@
     "release_date": "",
     "event": "",
     "date_text": "First seen October 31, 2026"
+  },
+  {
+    "name": "GoldenMrMime (Galar)",
+    "release_date": "2026-12-20",
+    "event": "Galar Gift Shop",
+    "date_text": "v9 release, December 20, 2026"
+  },
+  {
+    "name": "GoldenZeraora",
+    "release_date": "2026-12-20",
+    "event": "Battle Roulette (all-time record)",
+    "date_text": "v9 release, December 20, 2026"
+  },
+  {
+    "name": "GoldenMeltan",
+    "release_date": "2026-12-20",
+    "event": "Battle Gauntlet (all-time record)",
+    "date_text": "v9 release, December 20, 2026"
+  },
+  {
+    "name": "GoldenMagearna",
+    "release_date": "2026-12-20",
+    "event": "Speed Tower",
+    "date_text": "v9 release, December 20, 2026"
+  },
+  {
+    "name": "GoldenChikorita",
+    "release_date": "2026-12-25",
+    "event": "Christmas Promo",
+    "date_text": "December 25, 2026"
+  },
+  {
+    "name": "GoldenCyndaquil",
+    "release_date": "2026-12-25",
+    "event": "Christmas Promo",
+    "date_text": "December 25, 2026"
   }
 ]

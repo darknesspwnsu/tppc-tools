@@ -22,11 +22,14 @@ describe("UE/UG source list", () => {
 
     const goldenized = new Set([
       "Audino",
+      "Chikorita",
+      "Cyndaquil",
       "Gligar",
       "Gossifleur",
       "Grookey",
       "Hoopa",
       "Kangaskhan",
+      "Magearna",
       "Meowth (Alola)",
       "Nickit",
       "Phione",
@@ -37,7 +40,8 @@ describe("UE/UG source list", () => {
       "Tapu Bulu",
       "Tapu Fini",
       "Tapu Koko",
-      "Tapu Lele"
+      "Tapu Lele",
+      "Zeraora"
     ]);
     expect(entries.filter((name) => goldenized.has(name))).toEqual([]);
     expect(entries).toContain("Meowth (Galar)");

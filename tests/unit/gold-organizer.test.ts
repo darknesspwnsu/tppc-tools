@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 
+import rarityData from "@/data/gold/golden_rarity.json";
+import timelineData from "@/data/gold/golden_timeline.json";
 import {
   buildGoldOrganizerReferenceData,
   organizeGold,
@@ -40,6 +42,30 @@ describe("parseInput", () => {
 });
 
 describe("organizeGold", () => {
+  it("counts the December 2026 releases after Gligar and keeps both MrMime forms distinct", () => {
+    const names = [
+      "GoldenMrMime",
+      "GoldenGligar",
+      "GoldenMrMime (Galar)",
+      "GoldenZeraora",
+      "GoldenMeltan",
+      "GoldenMagearna (Original)",
+      "GoldenChikorita",
+      "GoldenCyndaquil"
+    ];
+    const result = organizeGold(
+      names.map((name) => ({ name, levelNum: 5 })).reverse(),
+      { ...DEFAULT_OPTS, dropDupes: true, missingRows: false },
+      timelineData,
+      rarityData
+    );
+
+    expect(result.completionCaught).toBe(names.length);
+    expect(result.output.split("\n").filter((line) => line.startsWith("Golden"))).toEqual(
+      names.map((name) => `${name} (Level: 5)`)
+    );
+  });
+
   it("keeps only golden entries and inserts missing rows", () => {
     const timeline = [{ name: "GoldenBulbasaur" }, { name: "GoldenIvysaur" }];
     const rarity = {
